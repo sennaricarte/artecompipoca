@@ -3,6 +3,10 @@ title: O Homem Duplicado
 description: "O que esperar de um filme que conta a história de um homem que descobre a existência de um duplo seu? Geralmente, filmes assim acabam caindo no…"
 pubDate: 2014-06-19
 autor: lexy-soares
+cover: "../../assets/capas/o-homem-duplicado-cena.jpg"
+coverAlt: "Cena de O Homem Duplicado: homem de barba e paletó se inclina para beijar uma mulher loira de coque, ao lado de um carro"
+coverCredito: "Divulgação"
+coverPosicao: "center 30%"
 origem: arquivo
 legacyUrl: /o-homem-duplicado-critica/
 draft: false
