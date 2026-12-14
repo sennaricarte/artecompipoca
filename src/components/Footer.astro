@@ -2,6 +2,7 @@
 import Logo from './Logo.astro';
 import { rotuloEditoriasSite } from '../lib/conteudo';
 import { site } from '../data/site';
+import { gtmId } from '../lib/gtm';
 
 const year = new Date().getFullYear();
 
@@ -43,6 +44,17 @@ const links = [
 						</a>
 					))
 				}
+				{
+					gtmId && (
+						<button
+							type="button"
+							data-abrir-consentimento
+							class="text-left text-sm text-muted transition-colors hover:text-pipoca focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pipoca"
+						>
+							Preferências de cookies
+						</button>
+					)
+				}
 			</nav>
 
 			<div class="flex gap-3 items-center">
@@ -51,6 +63,7 @@ const links = [
 					target="_blank"
 					rel="noopener noreferrer"
 					aria-label="Arte Com Pipoca no Instagram"
+					data-evento-social="instagram"
 					class="text-muted transition-colors hover:text-pipoca"
 				>
 					<svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -64,6 +77,7 @@ const links = [
 					target="_blank"
 					rel="noopener noreferrer"
 					aria-label="Arte Com Pipoca no Facebook"
+					data-evento-social="facebook"
 					class="text-muted transition-colors hover:text-pipoca"
 				>
 					<svg class="h-5 w-5" viewBox="0 0 24 24" aria-hidden="true">

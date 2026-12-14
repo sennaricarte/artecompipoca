@@ -1,3 +1,5 @@
+import { stat } from 'node:fs/promises';
+import { join } from 'node:path';
 import { getImage, type ImageMetadata } from 'astro:assets';
 
 const DISCOVER_VARIANTES = [
@@ -119,9 +121,22 @@ export async function getRssCoverEnclosure({
 
 	if (!imagem) return undefined;
 
-	return {
-		url: imagem.url,
-		type: 'image/jpeg',
-		length: 0,
-	};
+	// O enclosure exige o tamanho real do arquivo. A imagem gerada pelo
+	// getImage fica em dist/; se ela ainda não estiver lá (ou o tamanho não
+	// puder ser lido), o enclosure é omitido — nunca length 0, que é inválido
+	// e faz leitores de feed ignorarem/rejeitarem o item.
+	try {
+		const caminho = join(
+			process.cwd(),
+			'dist',
+			decodeURIComponent(new URL(imagem.url).pathname),
+		);
+		const { size } = await stat(caminho);
+		if (size > 0) {
+			return { url: imagem.url, type: 'image/jpeg', length: size };
+		}
+	} catch {
+		// sem arquivo legível em dist/: omite o enclosure
+	}
+	return undefined;
 }

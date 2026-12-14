@@ -61,6 +61,7 @@ const threadsPath =
 							rel="noopener noreferrer"
 							aria-label={rede.id === 'instagram' ? 'Seguir no Instagram' : `Compartilhar no ${rede.label}`}
 							title={rede.label}
+							data-evento-compartilhar={rede.id}
 						>
 							<svg class="h-5 w-5" viewBox="0 0 24 24" aria-hidden="true">
 								{rede.id === 'whatsapp' && (
@@ -140,6 +141,7 @@ const threadsPath =
 						rel="noopener noreferrer"
 						aria-label={rede.id === 'instagram' ? 'Seguir no Instagram' : `Compartilhar no ${rede.label}`}
 						title={rede.label}
+							data-evento-compartilhar={rede.id}
 					>
 						<svg class="h-5 w-5" viewBox="0 0 24 24" aria-hidden="true">
 							{rede.id === 'whatsapp' && (

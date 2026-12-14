@@ -104,6 +104,236 @@
 			"permanent": true
 		},
 		{
+			"source": "/sitemap.xml",
+			"destination": "/sitemap-index.xml",
+			"permanent": true
+		},
+		{
+			"source": "/feed",
+			"destination": "/rss.xml",
+			"permanent": true
+		},
+		{
+			"source": "/feed/",
+			"destination": "/rss.xml",
+			"permanent": true
+		},
+		{
+			"source": "/feed.xml",
+			"destination": "/rss.xml",
+			"permanent": true
+		},
+		{
+			"source": "/category/cinema",
+			"destination": "/cinema/",
+			"permanent": true
+		},
+		{
+			"source": "/category/cinema/",
+			"destination": "/cinema/",
+			"permanent": true
+		},
+		{
+			"source": "/category/series",
+			"destination": "/series/",
+			"permanent": true
+		},
+		{
+			"source": "/category/series/",
+			"destination": "/series/",
+			"permanent": true
+		},
+		{
+			"source": "/category/quadrinhos",
+			"destination": "/quadrinhos/",
+			"permanent": true
+		},
+		{
+			"source": "/category/quadrinhos/",
+			"destination": "/quadrinhos/",
+			"permanent": true
+		},
+		{
+			"source": "/category/musica",
+			"destination": "/musica/",
+			"permanent": true
+		},
+		{
+			"source": "/category/musica/",
+			"destination": "/musica/",
+			"permanent": true
+		},
+		{
+			"source": "/category/resenhas",
+			"destination": "/resenhas/",
+			"permanent": true
+		},
+		{
+			"source": "/category/resenhas/",
+			"destination": "/resenhas/",
+			"permanent": true
+		},
+		{
+			"source": "/author/daniel-serafim",
+			"destination": "/autores/daniel-serafim/",
+			"permanent": true
+		},
+		{
+			"source": "/author/daniel-serafim/",
+			"destination": "/autores/daniel-serafim/",
+			"permanent": true
+		},
+		{
+			"source": "/author/dhebora-ricarte",
+			"destination": "/autores/dhebora-ricarte/",
+			"permanent": true
+		},
+		{
+			"source": "/author/dhebora-ricarte/",
+			"destination": "/autores/dhebora-ricarte/",
+			"permanent": true
+		},
+		{
+			"source": "/author/gustavo-espeschit",
+			"destination": "/autores/gustavo-espeschit/",
+			"permanent": true
+		},
+		{
+			"source": "/author/gustavo-espeschit/",
+			"destination": "/autores/gustavo-espeschit/",
+			"permanent": true
+		},
+		{
+			"source": "/author/ivanildo-pereira",
+			"destination": "/autores/ivanildo-pereira/",
+			"permanent": true
+		},
+		{
+			"source": "/author/ivanildo-pereira/",
+			"destination": "/autores/ivanildo-pereira/",
+			"permanent": true
+		},
+		{
+			"source": "/author/leticia-magalhaes",
+			"destination": "/autores/leticia-magalhaes/",
+			"permanent": true
+		},
+		{
+			"source": "/author/leticia-magalhaes/",
+			"destination": "/autores/leticia-magalhaes/",
+			"permanent": true
+		},
+		{
+			"source": "/author/lexy-soares",
+			"destination": "/autores/lexy-soares/",
+			"permanent": true
+		},
+		{
+			"source": "/author/lexy-soares/",
+			"destination": "/autores/lexy-soares/",
+			"permanent": true
+		},
+		{
+			"source": "/author/marcos-antonio",
+			"destination": "/autores/marcos-antonio/",
+			"permanent": true
+		},
+		{
+			"source": "/author/marcos-antonio/",
+			"destination": "/autores/marcos-antonio/",
+			"permanent": true
+		},
+		{
+			"source": "/author/patricia-baleeira",
+			"destination": "/autores/patricia-baleeira/",
+			"permanent": true
+		},
+		{
+			"source": "/author/patricia-baleeira/",
+			"destination": "/autores/patricia-baleeira/",
+			"permanent": true
+		},
+		{
+			"source": "/author/paulo-rogerio-dos-santos",
+			"destination": "/autores/paulo-rogerio-dos-santos/",
+			"permanent": true
+		},
+		{
+			"source": "/author/paulo-rogerio-dos-santos/",
+			"destination": "/autores/paulo-rogerio-dos-santos/",
+			"permanent": true
+		},
+		{
+			"source": "/author/redacao",
+			"destination": "/autores/redacao/",
+			"permanent": true
+		},
+		{
+			"source": "/author/redacao/",
+			"destination": "/autores/redacao/",
+			"permanent": true
+		},
+		{
+			"source": "/author/regis-rocha",
+			"destination": "/autores/regis-rocha/",
+			"permanent": true
+		},
+		{
+			"source": "/author/regis-rocha/",
+			"destination": "/autores/regis-rocha/",
+			"permanent": true
+		},
+		{
+			"source": "/author/renato-brogiato",
+			"destination": "/autores/renato-brogiato/",
+			"permanent": true
+		},
+		{
+			"source": "/author/renato-brogiato/",
+			"destination": "/autores/renato-brogiato/",
+			"permanent": true
+		},
+		{
+			"source": "/author/senna-ricarte",
+			"destination": "/autores/senna-ricarte/",
+			"permanent": true
+		},
+		{
+			"source": "/author/senna-ricarte/",
+			"destination": "/autores/senna-ricarte/",
+			"permanent": true
+		},
+		{
+			"source": "/author/vivian-duarte",
+			"destination": "/autores/vivian-duarte/",
+			"permanent": true
+		},
+		{
+			"source": "/author/vivian-duarte/",
+			"destination": "/autores/vivian-duarte/",
+			"permanent": true
+		},
+		{
+			"source": "/author",
+			"destination": "/autores/",
+			"permanent": true
+		},
+		{
+			"source": "/author/",
+			"destination": "/autores/",
+			"permanent": true
+		},
+		{
+			"source": "/author/:slug",
+			"destination": "/autores/",
+			"permanent": true
+		},
+		{
+			"source": "/author/:slug/",
+			"destination": "/autores/",
+			"permanent": true
+		},
+		{
 			"source": "/20-maiores-atuacoes-femininas-da-historia-cinema/",
 			"destination": "/cinema/as-20-maiores-atuacoes-femininas-da-historia-do-cinema/",
 			"permanent": true
