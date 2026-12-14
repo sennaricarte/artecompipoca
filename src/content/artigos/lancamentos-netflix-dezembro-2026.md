@@ -4,6 +4,10 @@ seoTitle: "Lançamentos da Netflix em dezembro de 2026: séries e filmes"
 description: "Emily em Paris, As Novas Desventuras de Cliff Booth, Orgulho e Preconceito, Rauls e Dia Ruim: os principais lançamentos da Netflix em dezembro de 2026."
 pubDate: 2026-12-14T13:00:00-03:00
 autor: redacao
+cover: "../../assets/capas/lancamentos-netflix-dezembro-2026-cena.jpg"
+coverAlt: "Cena de Ainda Estou Aqui: uma mulher e cinco jovens posam sorrindo diante de uma casa com venezianas verdes, em um dia de sol"
+coverCredito: "Divulgação"
+coverPosicao: "center 30%"
 editoria: series
 origem: original
 draft: false
