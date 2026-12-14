@@ -3,6 +3,10 @@ title: 50 anos de 007 Contra Goldfinger
 description: "50 anos do filme que é considerado o melhor da série do espião! Quem diria que essa série seria ainda lembrada como uma das mais célebres do cinema?…"
 pubDate: 2014-09-18
 autor: lexy-soares
+cover: "../../assets/capas/50-anos-de-007-contra-goldfinger-cena.jpg"
+coverAlt: "Cena de 007 Contra Goldfinger: Sean Connery, como James Bond, apoiado no capô de um Aston Martin prateado em um gramado"
+coverCredito: "Divulgação"
+coverPosicao: "center 30%"
 origem: arquivo
 legacyUrl: /50-anos-de-007-contra-goldfinger/
 draft: false
