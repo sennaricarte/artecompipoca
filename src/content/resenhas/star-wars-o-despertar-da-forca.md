@@ -4,6 +4,10 @@ description: "Crítica de Star Wars: O Despertar da Força, de J. J. Abrams: nov
 pubDate: 2015-12-30
 updatedDate: 2026-12-14
 autor: lexy-soares
+cover: "../../assets/capas/star-wars-o-despertar-da-forca-cena.jpg"
+coverAlt: "Arte promocional de Star Wars: O Despertar da Força, com a heroína de sabre de luz vermelho, Han Solo e Leia ao centro, stormtroopers e a Millennium Falcon"
+coverCredito: "Divulgação/Lucasfilm"
+coverPosicao: "center 35%"
 origem: arquivo
 legacyUrl: /star-wars-o-despertar-da-forca-critica-iii/
 draft: false
