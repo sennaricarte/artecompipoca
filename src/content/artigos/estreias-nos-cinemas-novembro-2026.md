@@ -3,7 +3,7 @@ title: "Estreias nos cinemas em novembro de 2026: Feito Pipa, Jogos Vorazes e ma
 seoTitle: "Estreias nos cinemas em novembro de 2026: guia completo"
 description: "Estreias de novembro de 2026 nos cinemas do Brasil, semana a semana: Feito Pipa, Godzilla Minus Zero, Jogos Vorazes: Amanhecer na Colheita, Eu Sou o Rocky e Enfeitiçadas. Atualizado em 17/11."
 pubDate: 2026-10-09T17:00:00-03:00
-updatedDate: 2026-11-17
+updatedDate: 2026-12-14
 autor: redacao
 cover: "../../assets/capas/estreias-nos-cinemas-novembro-2026-cena.jpg"
 coverAlt: "Lázaro Ramos abraça o menino Gugu em cena do filme Feito Pipa"
@@ -12,6 +12,8 @@ editoria: cinema
 origem: original
 draft: false
 ---
+
+> **Guia de novembro de 2026.** Para a programação atual, veja o guia atualizado: [estreias nos cinemas em dezembro de 2026](/cinema/estreias-nos-cinemas-dezembro-2026/).
 
 Novembro de 2026 reúne um filme brasileiro premiado no exterior, o retorno de Panem aos cinemas e uma animação da Disney para fechar o mês. Este guia foi atualizado em **17 de novembro**: marcamos o que já estreou e o que ainda está por vir, semana a semana.
 
