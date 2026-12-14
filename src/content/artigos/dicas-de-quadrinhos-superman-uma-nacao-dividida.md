@@ -1,13 +1,16 @@
 ---
 title: "Dicas de Quadrinhos: Superman – Uma Nação Dividida"
-description: "[](https://www.addtoany.com/share_save)"
+description: "Superman na Guerra de Secessão: a HQ Elseworlds de Roger Stern e Eduardo Barreto em que Atticus Kent descobre os poderes no front da União."
 pubDate: 2015-04-06
+updatedDate: 2026-12-14
 autor: senna-ricarte
 origem: arquivo
 legacyUrl: /dicas-de-quadrinhos-superman-uma-nacao-dividida/
-draft: true
+draft: false
+notaEditorial: "Texto de abril de 2015, republicado do acervo; preço e edição citados refletem aquela época."
 editoria: quadrinhos
 ---
+
 Existem algumas HQs que você acaba de ler e por mais que tenha gostado não cria um sentimento afetivo por ela, já outras que antes mesmo de concluir a leitura ela já garantiu lugar na sua coleção (no meu caso isto quer dizer que não vendo, não dou e nem empresto, não adianta insistir). Admito que isto aconteça com frequência comigo, e **Superman – Uma Nação Dividida** (A Nation Divided) com certeza é uma delas.
 
 Comprei pela bagatela de R$ 5,50, esta edição foi lançada aqui no Brasil pela **Mythos Editora**. A HQ **Superman – Uma Nação Dividida** faz parte da série **Túnel do Tempo** (Elseworlds). Série em que os heróis da **DC Comics** são removidos de seu universo habitual e situados em cenários incomuns, sendo que alguns desses cenários realmente existiram na vida real e outros podem ser totalmente inovadores.
@@ -19,3 +22,5 @@ Quando vi o título da HQ imaginei que o **Homem de Aço** tivesse voltado no te
 Falar qualidade das ilustrações do **Eduardo Barreto** é chover no molhado, mas vale destacar o uniforme do Superman inspirado em uniformes da **Guerra Civil Americana**.
 
 O roteiro esta muito bem escrito, a narrativa feita em alguns momentos por meio de cartas que **Atticus Kent** escreve para os pais relatando suas experiências no front de batalha e também cartas com relatos dos seus superiores sobre as façanhas do jovem, deu um tom interessante a história, fica aqui também um toque, o final da história nos faz ver que mesmo em outro universo ele continua tendo os mesmos princípios do Superman que conhecemos.
+
+**Leia também:** [Todos os atores que interpretaram o Superman](/cinema/todos-os-atores-que-interpretaram-o-superman/) · [Crítica de Batman vs. Superman](/resenhas/batman-vs-superman-a-origem-da-justica/)

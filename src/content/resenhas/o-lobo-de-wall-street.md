@@ -1,11 +1,13 @@
 ---
 title: O Lobo de Wall Street
-description: "Certamente as relações com \"Os Bons Companheiros\" são mais imediatas. Se este era a adaptação das memórias do mafioso Henry Hill (vivido por Ray…"
+description: "Crítica de O Lobo de Wall Street, de Martin Scorsese: Leonardo DiCaprio em atuação consagradora no retrato excessivo de Jordan Belfort."
 pubDate: 2014-01-18
+updatedDate: 2026-12-14
 autor: andre-de-paula-eduardo
 origem: arquivo
 legacyUrl: /o-lobo-de-wall-street-critica/
-draft: true
+draft: false
+notaEditorial: "Texto de janeiro de 2014, em temporada de Oscar; republicado do acervo."
 obra: O Lobo de Wall Street
 tipo: filme
 ficha:
@@ -49,4 +51,4 @@ O que poderia haver de mais paradoxal, afinal, do que a cena em Jordan rasteja, 
 
 "O Lobo de Wall Street", acima de tudo, serve para mostrar que Scorsese continua pra lá de vigoroso – para quem não apreciou "Ilha do Medo" ou "A Invenção de Hugo Cabret", pode se regozijar com um Scorsese atuando num terreno que lhe é íntimo. Destaque-se também o elenco, uma impagável presença de **Matthew McCounaghey**, de **Rob Reiner**, do oscarizado **Jean Dujardin**, do novamente indicado **Jonah Hill** e, acima de tudo, **Leonardo DiCaprio** naquela que é possivelmente a melhor atuação em toda sua carreira. E novamente Scorsese concorrerá ao Oscar como diretor, assim como seu filme, e também Leonardo DiCaprio – e muito provavelmente não vencerão. E quem liga pra isso? Scorsese já é o grande vencedor no jogo do cinema, no qual prossegue como mestre inventivo e essencial.
 
-Saiba mais sobre **O Lobo de Wall Street**.
+**Leia também:** [Crítica de Clube da Luta](/resenhas/clube-da-luta-1999/)
