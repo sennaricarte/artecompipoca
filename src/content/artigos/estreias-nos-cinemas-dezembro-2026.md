@@ -4,6 +4,10 @@ seoTitle: "Estreias nos cinemas em dezembro de 2026: guia completo"
 description: "Estreias de dezembro de 2026 nos cinemas do Brasil: Vingadores: Doutor Destino, Duna: Parte Três, Malu Tatu, Cinco Júlias e os relançamentos do mês. Atualizado em 14/12."
 pubDate: 2026-12-14T12:00:00-03:00
 autor: redacao
+cover: "../../assets/capas/estreias-nos-cinemas-dezembro-2026-cena.jpg"
+coverAlt: "Godzilla emerge de uma tempestade, com relâmpagos ao fundo e energia azul ao redor do corpo"
+coverCredito: "Divulgação"
+coverPosicao: "center 30%"
 editoria: cinema
 origem: original
 draft: false
