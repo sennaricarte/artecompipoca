@@ -4,6 +4,10 @@ seoTitle: "Lançamentos do Prime Video em dezembro de 2026: séries e filmes"
 description: "Dia D, de Steven Spielberg, a temporada final de Maxton Hall, Missão Resgate de Natal e O Convite: os lançamentos do Prime Video em dezembro de 2026."
 pubDate: 2026-12-14T14:00:00-03:00
 autor: redacao
+cover: "../../assets/capas/lancamentos-prime-video-dezembro-2026-cena.jpg"
+coverAlt: "Cena de A Última Showgirl: dançarina de cabaré sorri usando cocar de pedrarias e grandes plumas azuis"
+coverCredito: "Divulgação"
+coverPosicao: "center 35%"
 editoria: series
 origem: original
 draft: false
