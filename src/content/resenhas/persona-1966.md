@@ -1,11 +1,13 @@
 ---
 title: Persona (1966)
-description: Cinema
+description: "Crítica de Persona (1966), de Ingmar Bergman: o enigma da atriz que emudece e da enfermeira que fala por duas, em closes inesquecíveis."
 pubDate: 2014-06-09
+updatedDate: 2026-12-14
 autor: ivanildo-pereira
 origem: arquivo
 legacyUrl: /oblogquenaoestavala/grandes-filmes-persona-1966/
-draft: true
+draft: false
+notaEditorial: "Texto de junho de 2014, republicado do acervo."
 obra: Persona (1966)
 tipo: filme
 ficha:
@@ -28,16 +30,6 @@ ficha:
   wikidataId: Q695255
 anoObra: 1966
 ---
-
-Cinema
-
-**Publicado em** junho 9th, 2014 | *por Ivanildo Pereira*
-
-1
-
-# Grandes filmes: PERSONA (1966)
-
--   [Tweet](http://twitter.com/share)
 
 ## Cotação: ★★★★★ Excelente
 
@@ -67,18 +59,4 @@ Se Alma consegue permanecer como ela mesma, isso fica a cargo de cada espectador
 
 Mas claro, essa é só uma interpretação sobre "Persona". O que nele é sonho? O que é realidade? O que significam aquelas imagens iniciais? Por que a imagem do menino estendendo a mão para a tela se repete no final? São muitas perguntas, por isso "Persona" permanece um enigma ainda hoje. Mesmo assim, embora sua personagem não tenha nada a dizer sobre o estado do mundo, Ingmar Bergman tinha muito a dizer sobre o ser humano. Ele investigava a alma humana, o fazia com imagens, e algumas das mais incríveis que ele concebeu estão neste filme, uma experiência ainda capaz de assombrar quem a assiste.
 
-**Tags:** Bibi Andersson, Grandes filmes, Ingmar Bergman, Liv Ullmann
-
-#### About the Author
-
-Ivanildo Pereira Me formei em Ciências Biológicas mas o amor pelo cinema e pela arte falou mais alto. Depois estudei Jornalismo, tendo me formado em 2013 e escrevo sobre cinema desde 2010, após ter feito o curso Teoria, Linguagem e Crítica Cinematográfica do crítico Pablo Villaça. Literatura, música e cinema são meus maiores interesses…
-
-#### Related Posts
-
-##### Grandes filmes: CHINATOWN (1974) →
-
-##### Grandes filmes: JANELA INDISCRETA (Rear Window, 1954) →
-
-##### Grandes filmes: NOITE DE ESTREIA (Opening Night, 1977) →
-
-##### Grandes filmes: O MESTRE (The Master, 2012) →
+**Leia também:** [Crítica de Chinatown (1974)](/resenhas/chinatown-1974/) · [Crítica de Janela Indiscreta (1954)](/resenhas/janela-indiscreta-1954/)

@@ -1,11 +1,13 @@
 ---
 title: 007 Contra Spectre
-description: "Quando foi anunciado que **Sam Mendes** iria dirigir outro filme de 007 após o sucesso de \"**Operação Skyfall**\" (2012), criou-se muita expectativa…"
+description: "Crítica de 007 Contra Spectre (2015): Daniel Craig e Sam Mendes revisitam o Bond clássico num suspense de espionagem divertido."
 pubDate: 2015-11-17
+updatedDate: 2026-12-14
 autor: lexy-soares
 origem: arquivo
 legacyUrl: /007-contra-spectre-critica-ii/
-draft: true
+draft: false
+notaEditorial: "Texto de novembro de 2015, em época de estreia; republicado do acervo."
 obra: 007 Contra Spectre
 tipo: filme
 ficha:
@@ -65,3 +67,5 @@ Esse tratamento dado aos vilões não se restringe apenas ao Franz Oberhauser. D
 Talvez por isso, o grande foco do filme seja mesmo em James Bond. Ele é quem conduz a trama, e é ao seu redor que tudo se desenrola. As novas informações e reviravoltas acontecem de acordo com suas descobertas, mesmo na trama paralela em que a "Equipe M" atua pra impedir o fechamento da Seção 00, e a substituição pelo novo sistema de vigilância do C. Uma jogada sábia do roteiro.
 
 Uma mera homenagem aos filmes clássicos da franquia, ou um ótimo suspense de espionagem? Pode ser as duas coisas, e ainda assim, ser um dos grandes filmes de James Bond, divertido e empolgante!
+
+**Leia também:** [Crítica de Jurassic World (2015)](/resenhas/jurassic-world-o-mundo-dos-dinossauros/) · [Ordem para assistir aos filmes dos Vingadores](/cinema/ordem-para-assistir-vingadores/)
