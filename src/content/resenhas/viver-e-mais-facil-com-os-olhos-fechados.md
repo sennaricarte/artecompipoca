@@ -3,6 +3,10 @@ title: Viver é Mais Fácil Com os Olhos Fechados
 description: "Tem filmes que, mesmo cheios de defeitos, conseguem nos conquistar. Seja por um personagem, seja por uma cena, etc. Este é o caso aqui. Um filme cuja…"
 pubDate: 2014-06-16
 autor: redacao
+cover: "../../assets/capas/viver-e-mais-facil-com-os-olhos-fechados-cena.jpg"
+coverAlt: "Cena de Viver É Mais Fácil com os Olhos Fechados: um adolescente, uma mulher de faixa na cabeça e um homem de chapéu de palha e gravata posam sérios numa estrada de terra"
+coverCredito: "Divulgação"
+coverPosicao: "center 30%"
 origem: arquivo
 legacyUrl: /viver-e-mais-facil-com-os-olhos-fechados-critica/
 draft: false
