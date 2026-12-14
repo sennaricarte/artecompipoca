@@ -10,9 +10,11 @@ import {
 	nomeTipoResenha,
 	imagensPost,
 	rotuloCapaResenha,
+	POSTS_POR_PAGINA,
 	TIPO_RESENHA_PARA_EDITORIA,
 	totalPaginas,
 } from '../../../lib/conteudo';
+import { HUBS, descricaoPaginaHub, hubLd } from '../../../lib/hubs';
 
 export async function getStaticPaths() {
 	const resenhas = await getResenhas();
@@ -35,8 +37,20 @@ const { pagina } = Astro.props;
 const resenhas = await getResenhas();
 const total = totalPaginas(resenhas.length);
 const paginaItens = fatiaPagina(resenhas, pagina);
-const intro =
-	'Críticas e opiniões sobre filmes, séries, HQs e álbuns. Leituras com contexto, nota quando couber e espaço para discordar.';
+const hub = HUBS.resenhas;
+const descricao = descricaoPaginaHub(hub, pagina, total);
+const collectionLd = hubLd({
+	hubId: 'resenhas',
+	nome: 'Resenhas',
+	descricao,
+	pagina,
+	totalPaginas: total,
+	itens: paginaItens.map((entry) => ({
+		titulo: entry.data.title,
+		href: `/resenhas/${entry.id}/`,
+	})),
+	deslocamento: (pagina - 1) * POSTS_POR_PAGINA,
+});
 const baseUrl = '/resenhas/';
 
 const autores = await Promise.all(
@@ -52,9 +66,14 @@ const autorPorId = Object.fromEntries(autores.map((a) => [a.id, a.nome]));
 ---
 
 <BaseLayout
-	title={`Resenhas – Página ${pagina}`}
-	description={intro}
+	title={`${hub.tituloSeo} – Página ${pagina}`}
+	description={descricao}
 >
+	<script
+		slot="head"
+		type="application/ld+json"
+		set:html={JSON.stringify(collectionLd)}
+	/>
 	<section class="mx-auto max-w-6xl px-4 py-10 md:px-6">
 		<Breadcrumb
 			items={[
@@ -67,7 +86,7 @@ const autorPorId = Object.fromEntries(autores.map((a) => [a.id, a.nome]));
 			Resenhas
 		</h1>
 		<p class="mt-2 text-sm text-muted">Página {pagina}</p>
-		<p class="mt-4 max-w-2xl text-muted">{intro}</p>
+		<p class="mt-4 max-w-2xl text-muted">{hub.abertura}</p>
 
 		<div class="mt-10 grid grid-cols-1 gap-x-6 gap-y-10 md:grid-cols-2 lg:grid-cols-3">
 			{

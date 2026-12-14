@@ -15,9 +15,11 @@ import {
 	editoriaDePost,
 	imagensPost,
 	totalPaginas,
+	POSTS_POR_PAGINA,
 	type EditoriaId,
 	type PostPorEditoria,
 } from '../../../lib/conteudo';
+import { HUBS, descricaoPaginaHub, hubLd } from '../../../lib/hubs';
 
 export async function getStaticPaths() {
 	const editorias = await getCollection('editorias');
@@ -52,6 +54,20 @@ const posts = await getPorEditoria(editoriaId);
 const total = totalPaginas(posts.length);
 const paginaItens = fatiaPagina(posts, pagina);
 const nome = editoria.data.nome || nomeEditoria(editoriaId);
+const hub = HUBS[editoriaId];
+const descricao = descricaoPaginaHub(hub, pagina, total);
+const collectionLd = hubLd({
+	hubId: editoriaId,
+	nome,
+	descricao,
+	pagina,
+	totalPaginas: total,
+	itens: paginaItens.map((item) => ({
+		titulo: item.entry.data.title,
+		href: hrefPost(item),
+	})),
+	deslocamento: (pagina - 1) * POSTS_POR_PAGINA,
+});
 const baseUrl = `/${editoriaId}/`;
 
 const autores = await Promise.all(
@@ -94,9 +110,14 @@ function propsCard(item: PostPorEditoria) {
 ---
 
 <BaseLayout
-	title={`${nome} – Página ${pagina}`}
-	description={editoria.data.descricao}
+	title={`${hub.tituloSeo} – Página ${pagina}`}
+	description={descricao}
 >
+	<script
+		slot="head"
+		type="application/ld+json"
+		set:html={JSON.stringify(collectionLd)}
+	/>
 	<section class="mx-auto max-w-6xl px-4 py-10 md:px-6">
 		<Breadcrumb
 			items={[
@@ -109,7 +130,7 @@ function propsCard(item: PostPorEditoria) {
 			{nome}
 		</h1>
 		<p class="mt-2 text-sm text-muted">Página {pagina}</p>
-		<p class="mt-4 max-w-2xl text-muted">{editoria.data.descricao}</p>
+		<p class="mt-4 max-w-2xl text-muted">{hub.abertura}</p>
 
 		<div class="mt-10 grid grid-cols-1 gap-x-6 gap-y-10 md:grid-cols-2 lg:grid-cols-3">
 			{paginaItens.map((item) => <CardPost {...propsCard(item)} />)}

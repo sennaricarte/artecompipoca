@@ -1,6 +1,6 @@
 ---
 title: "Lançamentos do Prime Video em outubro de 2026: Carrie, A Lista Terminal e mais"
-seoTitle: "Lançamentos do Prime Video em outubro de 2026: as principais séries e filmes"
+seoTitle: "Lançamentos do Prime Video em outubro de 2026: séries e filmes"
 description: "Carrie, de Mike Flanagan, a 2ª temporada de A Lista Terminal com Chris Pratt, Kill Jackie e mais: os principais lançamentos do Prime Video em outubro de 2026."
 pubDate: 2026-09-28T13:00:00-03:00
 autor: redacao

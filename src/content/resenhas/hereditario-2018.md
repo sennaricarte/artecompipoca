@@ -1,6 +1,6 @@
 ---
 title: "Crítica: Hereditário (2018) e o horror da herança familiar"
-seoTitle: "Crítica de Hereditário (2018): explicação, final e por que aterroriza tanto"
+seoTitle: "Crítica de Hereditário (2018): final explicado e terror"
 description: "Análise profunda de Hereditário (2018), estreia de Ari Aster com Toni Collette: o luto transformado em horror psicológico, o culto de Paimon e o desfecho perturbador."
 pubDate: 2026-10-07T18:00:00-03:00
 autor: senna-ricarte

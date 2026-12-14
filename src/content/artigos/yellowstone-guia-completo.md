@@ -1,6 +1,6 @@
 ---
 title: "Yellowstone: tudo o que você precisa saber antes de assistir"
-seoTitle: "Yellowstone: guia completo — ordem para assistir, personagens e spin-offs"
+seoTitle: "Yellowstone: guia completo, ordem para assistir e spin-offs"
 description: "Guia completo de Yellowstone: a ordem para assistir, os personagens principais, os spin-offs 1883, 1923 e mais, a saída de Kevin Costner e onde assistir no Brasil."
 pubDate: 2026-10-01T13:00:00-03:00
 autor: redacao

@@ -18,6 +18,8 @@ import {
 import { getStructuredDataImages } from '../../lib/imagens-seo';
 import { getResumoAutor } from '../../lib/autores';
 import BoxAutor from '../../components/BoxAutor.astro';
+import { autorLd, publisherLd } from '../../lib/entidade';
+import { faqLd } from '../../lib/faq';
 
 export async function getStaticPaths() {
 	const artigos = await getArtigos();
@@ -42,6 +44,8 @@ const autor = {
 	id: autorEntry?.id ?? entry.data.autor.id,
 	nome: autorEntry?.data.nome ?? 'Autor',
 	bio: resumoAutor.bioCompleta ?? '',
+	foto: autorEntry?.data.foto,
+	sameAs: autorEntry?.data.sameAs,
 };
 
 const site = Astro.site ?? new URL('https://artecompipoca.net');
@@ -49,7 +53,6 @@ const pageUrl = new URL(
 	`/${entry.data.editoria}/${entry.id}/`,
 	site,
 ).href;
-const autorUrl = new URL(`/autores/${autor.id}/`, site).href;
 const editoriaNome = nomeEditoria(entry.data.editoria);
 const seoTitle = entry.data.seoTitle ?? entry.data.title;
 const dateModified = entry.data.updatedDate ?? entry.data.pubDate;
@@ -74,16 +77,8 @@ const blogPosting: Record<string, unknown> = {
 	description: entry.data.description,
 	datePublished: entry.data.pubDate.toISOString(),
 	dateModified: dateModified.toISOString(),
-	author: {
-		'@type': 'Person',
-		name: autor.nome,
-		url: autorUrl,
-	},
-	publisher: {
-		'@type': 'Organization',
-		name: 'Arte Com Pipoca',
-		url: site.href,
-	},
+	author: autorLd({ ...autor, bio: undefined }),
+	publisher: publisherLd(),
 	mainEntityOfPage: {
 		'@type': 'WebPage',
 		'@id': pageUrl,
@@ -130,6 +125,8 @@ const itemListLd =
 			}
 		: null;
 
+const faqPaginaLd = faqLd(entry.body);
+
 const temCover = Boolean(entry.data.cover && entry.data.coverAlt);
 const temCartazTopo = Boolean(!temCover && entry.data.cartaz && entry.data.cartazAlt);
 ---
@@ -149,6 +146,15 @@ const temCartazTopo = Boolean(!temCover && entry.data.cartaz && entry.data.carta
 		type="application/ld+json"
 		set:html={JSON.stringify(blogPosting)}
 	/>
+	{
+		faqPaginaLd && (
+			<script
+				slot="head"
+				type="application/ld+json"
+				set:html={JSON.stringify(faqPaginaLd)}
+			/>
+		)
+	}
 	{
 		itemListLd && (
 			<script

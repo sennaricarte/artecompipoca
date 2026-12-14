@@ -1,6 +1,6 @@
 ---
 title: "A fusão Warner e Paramount: o que muda para quem assiste filmes e séries"
-seoTitle: "Fusão Warner e Paramount: o que muda para o assinante do HBO Max e Paramount+"
+seoTitle: "Fusão Warner e Paramount: o que muda no HBO Max e Paramount+"
 description: "A Paramount comprou a Warner Bros. Discovery por US$ 110 bilhões em fevereiro de 2026. Entenda o que muda para o assinante brasileiro, o streaming e o cinema."
 pubDate: 2026-10-01T14:00:00-03:00
 autor: redacao

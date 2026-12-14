@@ -10,17 +10,30 @@ import {
 	nomeTipoResenha,
 	imagensPost,
 	rotuloCapaResenha,
+	POSTS_POR_PAGINA,
 	TIPO_RESENHA_PARA_EDITORIA,
 	totalPaginas,
 } from '../../lib/conteudo';
+import { HUBS, hubLd } from '../../lib/hubs';
 
 const resenhas = await getResenhas();
 const paginaAtual = 1;
 const total = totalPaginas(resenhas.length);
 const paginaItens = fatiaPagina(resenhas, paginaAtual);
 const vazio = resenhas.length === 0;
-const intro =
-	'Críticas e opiniões sobre filmes, séries, HQs e álbuns. Leituras com contexto, nota quando couber e espaço para discordar.';
+const hub = HUBS.resenhas;
+const collectionLd = hubLd({
+	hubId: 'resenhas',
+	nome: 'Resenhas',
+	descricao: hub.descricaoSeo,
+	pagina: paginaAtual,
+	totalPaginas: total,
+	itens: paginaItens.map((entry) => ({
+		titulo: entry.data.title,
+		href: `/resenhas/${entry.id}/`,
+	})),
+	deslocamento: (paginaAtual - 1) * POSTS_POR_PAGINA,
+});
 const baseUrl = '/resenhas/';
 
 const autores = await Promise.all(
@@ -35,7 +48,12 @@ const autores = await Promise.all(
 const autorPorId = Object.fromEntries(autores.map((a) => [a.id, a.nome]));
 ---
 
-<BaseLayout title="Resenhas" description={intro} noindex={vazio}>
+<BaseLayout title={hub.tituloSeo} description={hub.descricaoSeo} noindex={vazio}>
+	<script
+		slot="head"
+		type="application/ld+json"
+		set:html={JSON.stringify(collectionLd)}
+	/>
 	<section class="mx-auto max-w-6xl px-4 py-10 md:px-6">
 		<Breadcrumb
 			items={[
@@ -46,7 +64,7 @@ const autorPorId = Object.fromEntries(autores.map((a) => [a.id, a.nome]));
 		<h1 class="font-display text-4xl tracking-wide text-text md:text-5xl">
 			Resenhas
 		</h1>
-		<p class="mt-4 max-w-2xl text-muted">{intro}</p>
+		<p class="mt-4 max-w-2xl text-muted">{hub.abertura}</p>
 
 		{
 			vazio ? (

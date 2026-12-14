@@ -4,7 +4,7 @@ import { getCollection, getEntry } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import CardPost from '../components/CardPost.astro';
 import home from '../data/home.json';
-import { site } from '../data/site';
+import { organizacaoLd, websiteLd } from '../lib/entidade';
 import {
 	chavePost,
 	getPorEditoria,
@@ -21,9 +21,6 @@ import {
 	type EditoriaId,
 	type PostPorEditoria,
 } from '../lib/conteudo';
-
-const siteUrl = site.url.replace(/\/?$/, '/');
-const logoUrl = new URL('/logo-arte-com-pipoca.png', site.url).href;
 
 type DestaqueResolvido = {
 	chave: string;
@@ -333,39 +330,7 @@ if (seoLen < 140 || seoLen > 160) {
 
 const jsonLd = {
 	'@context': 'https://schema.org',
-	'@graph': [
-		{
-			'@type': 'WebSite',
-			name: site.nome,
-			url: siteUrl,
-			potentialAction: {
-				'@type': 'SearchAction',
-				target: {
-					'@type': 'EntryPoint',
-					urlTemplate: `${siteUrl}busca/?q={search_term_string}`,
-				},
-				'query-input': 'required name=search_term_string',
-			},
-		},
-		{
-			'@type': 'Organization',
-			name: site.nome,
-			url: siteUrl,
-			logo: logoUrl,
-			publishingPrinciples: `${siteUrl}politica-editorial/`,
-			founder: {
-				'@type': 'Person',
-				name: 'Senna Ricarte',
-			},
-			contactPoint: {
-				'@type': 'ContactPoint',
-				contactType: 'customer support',
-				telephone: '+55-11-96148-5763',
-				email: site.emailContato,
-				availableLanguage: 'Portuguese',
-			},
-		},
-	],
+	'@graph': [websiteLd(), organizacaoLd()],
 };
 
 const linkSection =
