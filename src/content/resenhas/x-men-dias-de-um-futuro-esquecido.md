@@ -4,6 +4,10 @@ description: "Crítica de X-Men: Dias de um Futuro Esquecido, de Bryan Singer: v
 pubDate: 2014-05-28
 updatedDate: 2026-12-14
 autor: ivanildo-pereira
+cover: "../../assets/capas/x-men-dias-de-um-futuro-esquecido-cena.jpg"
+coverAlt: "Arte de divulgação de X-Men: Dias de um Futuro Esquecido, com Mística, Wolverine, Magneto, Professor Xavier e outros mutantes sobre um céu alaranjado"
+coverCredito: "Divulgação/20th Century Fox"
+coverPosicao: "center 30%"
 origem: arquivo
 legacyUrl: /oblogquenaoestavala/nos-cinemas-x-men-dias-de-um-futuro-esquecido-x-men-days-of-future-past-2014/
 draft: false
