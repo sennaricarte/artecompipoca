@@ -339,6 +339,11 @@
 			"permanent": true
 		},
 		{
+			"source": "/20th-century-boys/",
+			"destination": "/resenhas/20th-century-boys/",
+			"permanent": true
+		},
+		{
 			"source": "/50-anos-de-007-contra-goldfinger/",
 			"destination": "/cinema/50-anos-de-007-contra-goldfinger/",
 			"permanent": true
@@ -351,6 +356,11 @@
 		{
 			"source": "/anos-incriveis/",
 			"destination": "/resenhas/anos-incriveis/",
+			"permanent": true
+		},
+		{
+			"source": "/batman-ano-um-resenha/",
+			"destination": "/resenhas/batman-ano-um/",
 			"permanent": true
 		},
 		{
@@ -384,6 +394,16 @@
 			"permanent": true
 		},
 		{
+			"source": "/dark-horse-apresenta/",
+			"destination": "/resenhas/dark-horse-apresenta/",
+			"permanent": true
+		},
+		{
+			"source": "/dicas-de-quadrinhos-superman-uma-nacao-dividida/",
+			"destination": "/quadrinhos/dicas-de-quadrinhos-superman-uma-nacao-dividida/",
+			"permanent": true
+		},
+		{
 			"source": "/especial-oscar-a-malvada/",
 			"destination": "/resenhas/a-malvada/",
 			"permanent": true
@@ -404,8 +424,18 @@
 			"permanent": true
 		},
 		{
+			"source": "/hellblazer-infernal-habitos-perigosos/",
+			"destination": "/resenhas/hellblazer-infernal-habitos-perigosos/",
+			"permanent": true
+		},
+		{
 			"source": "/index.php/20-maiores-atuacoes-femininas-da-historia-cinema/",
 			"destination": "/cinema/as-20-maiores-atuacoes-femininas-da-historia-do-cinema/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/20th-century-boys/",
+			"destination": "/resenhas/20th-century-boys/",
 			"permanent": true
 		},
 		{
@@ -421,6 +451,11 @@
 		{
 			"source": "/index.php/anos-incriveis/",
 			"destination": "/resenhas/anos-incriveis/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/batman-ano-um-resenha/",
+			"destination": "/resenhas/batman-ano-um/",
 			"permanent": true
 		},
 		{
@@ -454,6 +489,16 @@
 			"permanent": true
 		},
 		{
+			"source": "/index.php/dark-horse-apresenta/",
+			"destination": "/resenhas/dark-horse-apresenta/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/dicas-de-quadrinhos-superman-uma-nacao-dividida/",
+			"destination": "/quadrinhos/dicas-de-quadrinhos-superman-uma-nacao-dividida/",
+			"permanent": true
+		},
+		{
 			"source": "/index.php/especial-oscar-a-malvada/",
 			"destination": "/resenhas/a-malvada/",
 			"permanent": true
@@ -471,6 +516,11 @@
 		{
 			"source": "/index.php/hayden-christensen-e-a-maldicao-do-ator-pop/",
 			"destination": "/cinema/hayden-christensen-e-a-maldicao-do-ator-pop/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/hellblazer-infernal-habitos-perigosos/",
+			"destination": "/resenhas/hellblazer-infernal-habitos-perigosos/",
 			"permanent": true
 		},
 		{
@@ -559,6 +609,11 @@
 			"permanent": true
 		},
 		{
+			"source": "/index.php/o-lobo-de-wall-street-critica/",
+			"destination": "/resenhas/o-lobo-de-wall-street/",
+			"permanent": true
+		},
+		{
 			"source": "/index.php/o-problema-com-os-herois-em-batman-vs-superman/",
 			"destination": "/cinema/o-problema-com-os-herois-em-batman-vs-superman/",
 			"permanent": true
@@ -571,6 +626,11 @@
 		{
 			"source": "/index.php/o-som-doutor-jivago-1965/",
 			"destination": "/musica/o-som-do-doutor-jivago-1965/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/oblogquenaoestavala/filmes-do-outro-mundo-donnie-darko-2001/",
+			"destination": "/resenhas/donnie-darko-2001/",
 			"permanent": true
 		},
 		{
@@ -599,6 +659,11 @@
 			"permanent": true
 		},
 		{
+			"source": "/index.php/oblogquenaoestavala/grandes-filmes-janela-indiscreta-rear-window-1954/",
+			"destination": "/resenhas/janela-indiscreta-1954/",
+			"permanent": true
+		},
+		{
 			"source": "/index.php/oblogquenaoestavala/grandes-filmes-o-mestre-the-master-2012/",
 			"destination": "/resenhas/o-mestre-2012/",
 			"permanent": true
@@ -606,6 +671,21 @@
 		{
 			"source": "/index.php/oblogquenaoestavala/nos-cinemas-transformers-a-era-da-extincao-transformers-age-of-extinction-2014/",
 			"destination": "/resenhas/transformers-a-era-da-extincao/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/oblogquenaoestavala/nos-cinemas-x-men-dias-de-um-futuro-esquecido-x-men-days-of-future-past-2014/",
+			"destination": "/resenhas/x-men-dias-de-um-futuro-esquecido/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/os-10-melhores-titulos-vertigo/",
+			"destination": "/quadrinhos/os-10-melhores-titulos-vertigo/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/parafusos-zumbis-e-monstros-do-espaco/",
+			"destination": "/resenhas/parafusos-zumbis-e-monstros-do-espaco/",
 			"permanent": true
 		},
 		{
@@ -626,6 +706,21 @@
 		{
 			"source": "/index.php/sr-holmes-critica/",
 			"destination": "/resenhas/sr-holmes/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/star-wars-o-despertar-da-forca-critica-ii/",
+			"destination": "/resenhas/star-wars-o-despertar-da-forca/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/star-wars-o-despertar-da-forca-critica-iii/",
+			"destination": "/resenhas/star-wars-o-despertar-da-forca/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/star-wars-o-despertar-da-forca/",
+			"destination": "/resenhas/star-wars-o-despertar-da-forca/",
 			"permanent": true
 		},
 		{
@@ -759,6 +854,11 @@
 			"permanent": true
 		},
 		{
+			"source": "/o-lobo-de-wall-street-critica/",
+			"destination": "/resenhas/o-lobo-de-wall-street/",
+			"permanent": true
+		},
+		{
 			"source": "/o-problema-com-os-herois-em-batman-vs-superman/",
 			"destination": "/cinema/o-problema-com-os-herois-em-batman-vs-superman/",
 			"permanent": true
@@ -771,6 +871,11 @@
 		{
 			"source": "/o-som-doutor-jivago-1965/",
 			"destination": "/musica/o-som-do-doutor-jivago-1965/",
+			"permanent": true
+		},
+		{
+			"source": "/oblogquenaoestavala/filmes-do-outro-mundo-donnie-darko-2001/",
+			"destination": "/resenhas/donnie-darko-2001/",
 			"permanent": true
 		},
 		{
@@ -799,6 +904,11 @@
 			"permanent": true
 		},
 		{
+			"source": "/oblogquenaoestavala/grandes-filmes-janela-indiscreta-rear-window-1954/",
+			"destination": "/resenhas/janela-indiscreta-1954/",
+			"permanent": true
+		},
+		{
 			"source": "/oblogquenaoestavala/grandes-filmes-o-mestre-the-master-2012/",
 			"destination": "/resenhas/o-mestre-2012/",
 			"permanent": true
@@ -806,6 +916,21 @@
 		{
 			"source": "/oblogquenaoestavala/nos-cinemas-transformers-a-era-da-extincao-transformers-age-of-extinction-2014/",
 			"destination": "/resenhas/transformers-a-era-da-extincao/",
+			"permanent": true
+		},
+		{
+			"source": "/oblogquenaoestavala/nos-cinemas-x-men-dias-de-um-futuro-esquecido-x-men-days-of-future-past-2014/",
+			"destination": "/resenhas/x-men-dias-de-um-futuro-esquecido/",
+			"permanent": true
+		},
+		{
+			"source": "/os-10-melhores-titulos-vertigo/",
+			"destination": "/quadrinhos/os-10-melhores-titulos-vertigo/",
+			"permanent": true
+		},
+		{
+			"source": "/parafusos-zumbis-e-monstros-do-espaco/",
+			"destination": "/resenhas/parafusos-zumbis-e-monstros-do-espaco/",
 			"permanent": true
 		},
 		{
@@ -826,6 +951,21 @@
 		{
 			"source": "/sr-holmes-critica/",
 			"destination": "/resenhas/sr-holmes/",
+			"permanent": true
+		},
+		{
+			"source": "/star-wars-o-despertar-da-forca-critica-ii/",
+			"destination": "/resenhas/star-wars-o-despertar-da-forca/",
+			"permanent": true
+		},
+		{
+			"source": "/star-wars-o-despertar-da-forca-critica-iii/",
+			"destination": "/resenhas/star-wars-o-despertar-da-forca/",
+			"permanent": true
+		},
+		{
+			"source": "/star-wars-o-despertar-da-forca/",
+			"destination": "/resenhas/star-wars-o-despertar-da-forca/",
 			"permanent": true
 		},
 		{

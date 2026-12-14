@@ -1,15 +1,17 @@
 ---
 title: Hellblazer Infernal - Hábitos Perigosos
-description: "Um homem descobre que está com câncer terminal no pulmão. Mas decide que não vai se entregar tão facilmente. Não, eu não estou falando do **Walter…"
+description: "John Constantine descobre um câncer terminal e decide não se entregar: crítica de Hábitos Perigosos, o arco clássico de Garth Ennis no Hellblazer."
 pubDate: 2014-05-18
+updatedDate: 2026-12-14
 autor: lexy-soares
 origem: arquivo
 legacyUrl: /hellblazer-infernal-habitos-perigosos/
-draft: true
+draft: false
 obra: Hellblazer Infernal - Hábitos Perigosos
 tipo: hq
 notaEditorial: "Texto de maio de 2014; a referência ao então vindouro seriado Constantine reflete aquela época."
 ---
+
 Um homem descobre que está com câncer terminal no pulmão. Mas decide que não vai se entregar tão facilmente. Não, eu não estou falando do **Walter White**, mas de **John Constantine**, o maior e mais famoso mago dos quadrinhos adultos, criado por **Alan Moore** em 1985, durante sua passagem pela revista do **Monstro do Pântano**. Em um encadernado que acaba de ser lançado pela Panini, ele enfrenta um mal que talvez nenhum de seus "poderes" e conhecimento de magia poderão ajudar a vencer.
 
 Publicado Nos EUA em 1991 na revista mensal do mago, **HELLBLAZER**, a saga começa quando John descobre que está com câncer terminal, devido ao uso abusivo de cigarro. Quem conhece o personagem sabe que um dos seus charmes é justamente esse vício. O cigarro dá ao personagem um ar de malandro, que só ajuda a acentuar sua canalhice. Assim, **Garth Ennis**, na época estreante no mercado americano, teve a brilhante ideia de começar sua fase na revista com a descoberta de que o protagonista está às portas da morte devido à isso. "O que eu poderia fazer com ele que ainda não havia sido feito? Matá-lo, talvez.", diria o autor mais tarde.
@@ -29,3 +31,5 @@ A revista possui apenas um defeito: os desenhos. O traço de Will Simpson são u
 Após a conclusão da fase inicial do personagem, em "Hellblazer Origens", a fase seguinte começa com o título "Hellblazer Infernal", e, para o leitor que ainda não teve o prazer de ler a fase Garth Ennis, é uma das melhores do personagem. Ennis escreveu um Constantine mais humano, no sentido de ser mais próximo de uma pessoa real. Um cara comum que só quer beber com os amigos, e que sabe que seu principal poder mágico é a esperteza. Claro que, sem deixar de lado os monstros e demônios do dia a dia dele.
 
 A edição inicial tem 212 páginas, possui 8 histórias da saga "Hábitos perigosos" e seu epílogo, e já está nas bancas. Essas histórias já haviam sido lançadas no Brasil, primeiramente pela editora Abril, em 1995, nos primeiros números da revista **VERTIGO.** Anos depois, a Pixel publicou Hábitos Perigosos como encadernado, mas sem o epílogo. Agora, teremos a história completa, além da promessa da Panini de publicar toda a fase Ennis. Acredito que, se o leitor nunca leu nada do personagem, pode acontecer o mesmo que aconteceu comigo quando li a edição da editora Abril: ficar fã do personagem, e começar a colecioná-lo. Garanto que você não vai se decepcionar.
+
+**Leia também:** [Os 10 melhores títulos Vertigo](/quadrinhos/os-10-melhores-titulos-vertigo/) · [Crítica de Preacher](/resenhas/preacher/)

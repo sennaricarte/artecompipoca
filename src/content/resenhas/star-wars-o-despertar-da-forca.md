@@ -1,11 +1,13 @@
 ---
 title: Star Wars - O Despertar da Força
-description: "Finalmente! Depois de anos, um novo filme de **Star Wars**! Quando parecia que nunca mais teríamos um episódio da série, já que **George Lucas**…"
+description: "Crítica de Star Wars: O Despertar da Força, de J. J. Abrams: novos personagens, nostalgia da trilogia clássica e o retorno da saga à Disney."
 pubDate: 2015-12-30
+updatedDate: 2026-12-14
 autor: lexy-soares
 origem: arquivo
 legacyUrl: /star-wars-o-despertar-da-forca-critica-iii/
-draft: true
+draft: false
+notaEditorial: "Texto de dezembro de 2015, em época de estreia; republicado do acervo."
 obra: Star Wars - O Despertar da Força
 tipo: filme
 ficha:
@@ -50,3 +52,5 @@ Mas nem tudo é perfeito, infelizmente. O roteiro possui furos. O tema do confli
 A única história entre os episódios que tem explicação é quanto ao paradeiro de [Luke Skywalker](http://pt.starwars.wikia.com/wiki/Luke_Skywalker). Embora não tenhamos uma explicação sobre qual a importância dele no futuro da batalha entre a Primeira Ordem e a República, ao menos ficamos sabendo sobre os motivos dele estar desaparecido, e como aconteceu.
 
 E, com tudo isso, o filme é ruim? Não totalmente. Se você se focar apenas nos novos personagens, e como eles ainda estão sendo construídos dentro do universo de Star Wars, então, até que é um bom e divertido filme. Mas fica aquele gosto de que é apenas mais um episódio da série, sem nada de especial. E com partes faltando.
+
+**Leia também:** [Ordem para assistir Homem-Aranha](/cinema/ordem-para-assistir-homem-aranha/)

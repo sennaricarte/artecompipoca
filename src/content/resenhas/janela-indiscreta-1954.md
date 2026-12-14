@@ -1,11 +1,13 @@
 ---
 title: Janela Indiscreta (1954)
-description: Cinema
+description: "Crítica de Janela Indiscreta (1954), de Alfred Hitchcock: James Stewart imobilizado, Grace Kelly e o voyeurismo como motor do suspense."
 pubDate: 2014-04-29
+updatedDate: 2026-12-14
 autor: ivanildo-pereira
 origem: arquivo
 legacyUrl: /oblogquenaoestavala/grandes-filmes-janela-indiscreta-rear-window-1954/
-draft: true
+draft: false
+notaEditorial: "Texto de abril de 2014, republicado do acervo."
 obra: Janela Indiscreta (1954)
 tipo: filme
 ficha:
@@ -33,16 +35,6 @@ ficha:
   wikidataId: Q34414
 anoObra: 1954
 ---
-
-Cinema
-
-**Publicado em** abril 29th, 2014 | *por Ivanildo Pereira*
-
-1
-
-# Grandes filmes: JANELA INDISCRETA (Rear Window, 1954)
-
--   [Tweet](http://twitter.com/share)
 
 ## Cotação: ★★★★★ Excelente
 
@@ -72,18 +64,4 @@ Isso mostra como "Janela Indiscreta" funciona em vários níveis – novamente, 
 
 No entanto, é no aspecto da bisbilhotice humana que Hitchcock deu a palavra final com "Janela Indiscreta". No fundo, com esse filme ele responde à questão primordial do *voyeur*, tão importante em tempos de *Big Brothers* e da generalizada exposição das intimidades. Por que gostamos de espionar as pessoas? Bem, de acordo com a história de Jeff, é porque queremos escapar um pouco das nossas vidas e dos nossos problemas vendo as vidas dos outros. Esse, aliás, também é um dos motivos pelos quais vamos ao cinema – o voyeurismo e o cinema são a mesma coisa para Hitchcock. E nessa fuga, sempre achamos que as vidas dos outros são mais interessantes. Na grande maioria das vezes, não são. Só quando há um assassinato envolvido.
 
-**Tags:** Alfred Hitchcock, Grandes filmes
-
-#### About the Author
-
-Ivanildo Pereira Me formei em Ciências Biológicas mas o amor pelo cinema e pela arte falou mais alto. Depois estudei Jornalismo, tendo me formado em 2013 e escrevo sobre cinema desde 2010, após ter feito o curso Teoria, Linguagem e Crítica Cinematográfica do crítico Pablo Villaça. Literatura, música e cinema são meus maiores interesses…
-
-#### Related Posts
-
-##### Grandes filmes: CREPÚSCULO DOS DEUSES (Sunset Blvd., 1950) →
-
-##### Grandes filmes: CHINATOWN (1974) →
-
-##### Grandes filmes: PERSONA (1966) →
-
-##### Grandes filmes: NOITE DE ESTREIA (Opening Night, 1977) →
+**Leia também:** [Crítica de Chinatown](/resenhas/chinatown-1974/) · [Crítica de Crepúsculo dos Deuses](/resenhas/crepusculo-dos-deuses-1950/)

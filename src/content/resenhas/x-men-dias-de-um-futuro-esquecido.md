@@ -1,11 +1,13 @@
 ---
 title: "X-Men: Dias de um Futuro Esquecido"
-description: Cinema
+description: "Crítica de X-Men: Dias de um Futuro Esquecido, de Bryan Singer: viagem no tempo, duas gerações de mutantes e o retorno do diretor à franquia."
 pubDate: 2014-05-28
+updatedDate: 2026-12-14
 autor: ivanildo-pereira
 origem: arquivo
 legacyUrl: /oblogquenaoestavala/nos-cinemas-x-men-dias-de-um-futuro-esquecido-x-men-days-of-future-past-2014/
-draft: true
+draft: false
+notaEditorial: "Texto de maio de 2014, em época de estreia nos cinemas; republicado do acervo."
 obra: "X-Men: Dias de um Futuro Esquecido"
 tipo: filme
 ficha:
@@ -36,18 +38,6 @@ ficha:
 anoObra: 2014
 ---
 
-<!-- CONFERIR: pubDate aproximada pelo primeiro snapshot do Wayback -->
-
-Cinema
-
-**Publicado em** maio 23rd, 2014 | *por Ivanildo Pereira*
-
-0
-
-# Nos cinemas: X-MEN: DIAS DE UM FUTURO ESQUECIDO (X-Men: Days of Future Past, 2014)
-
--   [Tweet](http://twitter.com/share)
-
 ## Cotação: ★★★★★ Excelente
 
 *DE VOLTA PARA O PASSADO… DE UMA FRANQUIA E DE UM CINEASTA*
@@ -76,18 +66,4 @@ Apesar do humor, a história toca em alguns temas bem sérios, como é de praxe 
 
 Por isso mesmo, não deixa de ser curioso o fato de Bryan Singer fazer de "Dias de um Futuro Esquecido" seu melhor trabalho em anos. Aqui, ele reflete sobre toda a cinessérie dos X-Men, ao final cria um novo caminho pelo qual a franquia pode seguir, e de certa forma também volta no tempo, a uma época na qual ele era um cineasta muito interessante. Os erros do passado não são tão facilmente apagados como na ficção, mas pelo menos quanto às suas qualidades como cineasta, agora podemos voltar a ter esperança em Singer.
 
-**Tags:** Bryan Singer, Hugh Jackman, Ian McKellen, James McAvoy, Jennifer Lawrence, Michael Fassbender, Patrick Stewart, Super-heróis
-
-#### About the Author
-
-Ivanildo Pereira Me formei em Ciências Biológicas mas o amor pelo cinema e pela arte falou mais alto. Depois estudei Jornalismo, tendo me formado em 2013 e escrevo sobre cinema desde 2010, após ter feito o curso Teoria, Linguagem e Crítica Cinematográfica do crítico Pablo Villaça. Literatura, música e cinema são meus maiores interesses…
-
-#### Related Posts
-
-##### Nos cinemas: O ESPETACULAR HOMEM-ARANHA 2: A AMEAÇA DE ELECTRO (The Amazing Spider-Man 2, 2014) →
-
-##### Nos cinemas: CAPITÃO AMÉRICA 2: O SOLDADO INVERNAL (Captain America: The Winter Soldier, 2014) →
-
-##### Nos cinemas: 12 ANOS DE ESCRAVIDÃO (12 Years a Slave, 2013) →
-
-##### Nos cinemas: TRAPAÇA (American Hustle, 2013) →
+**Leia também:** [Ordem para assistir aos filmes dos Vingadores](/cinema/ordem-para-assistir-vingadores/)

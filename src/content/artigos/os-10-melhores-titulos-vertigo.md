@@ -1,13 +1,16 @@
 ---
 title: Os 10 Melhores títulos Vertigo
-description: "[](https://www.addtoany.com/share_save)"
+description: "Dez grandes títulos do selo Vertigo além dos óbvios: Daytripper, Escalpo, Y – O Último Homem, Leões de Bagdá e outras HQs adultas essenciais."
 pubDate: 2015-06-29
+updatedDate: 2026-12-14
 autor: lexy-soares
 origem: arquivo
 legacyUrl: /os-10-melhores-titulos-vertigo/
-draft: true
+draft: false
+notaEditorial: "Texto de junho de 2015, republicado do acervo; referências ao mercado e aos lançamentos da época refletem aquele momento."
 editoria: quadrinhos
 ---
+
 O selo **Vertigo** é um dos pilares dos quadrinhos adultos mainstream, desde a sua criação, em 1993 (embora o fã do selo saiba que suas raízes começaram muitos anos antes). Não seria absurdo dizer que os quadrinhos para maiores não teriam o mesmo sucesso de mídia e no coração dos leitores hoje em dia se não fosse o selo.
 
 Pra este texto, resolvi listar 10 grandes obras do selo, pela sua qualidade e originalidade. Resolvi fugir dos óbvios Sandman, Preacher, entre outros medalhões top de vendas, e colocar alguns títulos que poucos lembram na hora de fazer suas listas de melhores.
@@ -70,4 +73,4 @@ Eu costumo chamar essa de "O Breaking Bad dos quadrinhos". Além de ter o tráfi
 
 Em uma das séries com melhor roteiro que eu já li. A forma realista como os decadentes índios americanos são retratados nessa HQ, a crudeza do meio em que eles vivem, a linguagem, etc. Jason Aaron não tem medo de ser explícito nessa bela e envolvente história. Focando inicialmente em Cavalo Ruim, mas logo dando espaço igual à cada um dos envolvidos na trama, somos lançados às sagas individuais deles, que se juntam em um todo fascinante.
 
-loading...
+**Leia também:** [Crítica de Preacher](/resenhas/preacher/) · [Crítica de Hellblazer: Hábitos Perigosos](/resenhas/hellblazer-infernal-habitos-perigosos/)

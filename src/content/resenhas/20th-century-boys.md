@@ -1,11 +1,12 @@
 ---
 title: 20th Century Boys
-description: "Se eu puder eleger os dois melhores mangás em bancas brasileiras atualmente, escolho **Monster** e **20th Century Boys**, não por acaso ambos…"
+description: "Crítica de 20th Century Boys, de Naoki Urasawa: suspense adulto, saltos no tempo e o mistério do Amigo em um dos grandes mangás dos anos 2000."
 pubDate: 2014-09-15
+updatedDate: 2026-12-14
 autor: lexy-soares
 origem: arquivo
 legacyUrl: /20th-century-boys/
-draft: true
+draft: false
 obra: 20th Century Boys
 tipo: hq
 notaEditorial: "Texto de setembro de 2014; a avaliação sobre mangás então em bancas reflete aquele momento."
@@ -22,3 +23,5 @@ Essa é a trama dos primeiros volumes. Mas Urasawa narra com uma abundância de 
 E, como um grande mestre da narrativa, em poucos volumes **Naoki Urasawa** dá um salto cronológico, e a história avança até o ano de 2014. Bem no momento em que o nosso grupo de heróis iria investir contra o ataque do "Amigo". Neste mundo "futurista", o Japão está em paz. Tudo graças ao "Amigo", considerado o grande herói do **Reveillon de Sangue**. E o Partido da Amizade domina o país, em um estado ditatorial disfarçado, quase como em 1984, de George Orwell. Nesse mundo, Kana, a sobrinha de Kenji é a nossa nova heroína. Ela sabe o que realmente aconteceu na virada do milênio, mas a princípio não pode fazer nada. Mas quando uma nova conspiração começa a se aproximar dela, a trama retoma sua narrativa de suspense.
 
 E, quando acreditamos que a revista será agora apenas sobre a heroína em 2014, eis que novos flashbacks recontam o que aconteceu nos anos entre esse salto cronológico. Mas, ao contrário do que pode parecer a princípio, o autor não se perde, e não faz com a história fique dividida entre o antes e o depois do **Reveillon de Sangue**. Independente de qual tempo está sendo mostrado na trama, há um senso de unidade o tempo todo. O leitor que for fisgado nos primeiros números da revista, com toda a certeza vai querer continuar acompanhando até o final (como eu). Ao todo, a série possuirá 22 volumes, e no Brasil está sendo publicado pela Panini.
+
+**Leia também:** [Os 10 melhores títulos Vertigo](/quadrinhos/os-10-melhores-titulos-vertigo/)
