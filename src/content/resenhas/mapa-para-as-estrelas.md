@@ -3,6 +3,10 @@ title: Mapa Para as Estrelas
 description: "No começo de sua carreira, seus filmes eram bizarros visualmente, com cenas beirando o \"gore\", e monstruosidades físicas nos personagens. Vide…"
 pubDate: 2015-02-24
 autor: lexy-soares
+cover: "../../assets/capas/mapa-para-as-estrelas-cena.jpg"
+coverAlt: "Cena de Mapa para as Estrelas: jovem de franja e cabelo curto, com blusa verde, ao lado de um espelho que reflete seu rosto, em luz esverdeada"
+coverCredito: "Divulgação"
+coverPosicao: "center 30%"
 origem: arquivo
 legacyUrl: /mapa-para-estrelas-critica/
 draft: false
