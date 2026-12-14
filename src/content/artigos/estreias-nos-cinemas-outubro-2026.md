@@ -3,6 +3,7 @@ title: "Estreias de outubro de 2026 nos cinemas: Street Fighter, Aaron Sorkin e 
 seoTitle: "Estreias nos cinemas em outubro de 2026: os destaques semana a semana"
 description: "Street Fighter, o novo filme de Aaron Sorkin, a volta de Jogos Vorazes às telas e shows de Queen, BTS e Black Sabbath: os destaques de outubro nos cinemas."
 pubDate: 2026-09-26T12:00:00-03:00
+updatedDate: 2026-12-14
 autor: redacao
 cover: "../../assets/capas/estreias-nos-cinemas-outubro-2026-cena.jpg"
 coverAlt: "Balde de pipoca com óculos 3D sobre o apoio de braço de poltrona vermelha em sala de cinema"
@@ -11,6 +12,8 @@ editoria: cinema
 origem: original
 draft: false
 ---
+
+> **Guia de outubro de 2026.** Para a programação atual, veja o guia atualizado: [estreias nos cinemas em dezembro de 2026](/cinema/estreias-nos-cinemas-dezembro-2026/).
 
 Outubro é um mês cheio nas salas: tem adaptação de videogame, drama sobre os bastidores das redes sociais, clássicos de volta à tela grande e uma quantidade incomum de shows e filmes musicais. Separamos os destaques semana a semana. As datas seguem o calendário das distribuidoras e podem mudar, então vale confirmar na sua cidade antes de sair de casa.
 

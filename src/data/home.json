@@ -1,8 +1,8 @@
 {
 	"destaqueFixo": "",
 	"destaques": [
-		"artigos/melhores-streamings-no-brasil-2026",
-		"artigos/estreias-nos-cinemas-novembro-2026",
+		"artigos/estreias-nos-cinemas-dezembro-2026",
+		"artigos/lancamentos-netflix-dezembro-2026",
 		"artigos/ordem-para-assistir-vingadores"
 	],
 	"introducao": "Cinema, séries, HQ - Quadrinhos e música com olhar de fã e rigor de crítica. No ar desde 2013, o Arte Com Pipoca está de volta com o acervo revisado e muita coisa nova pela frente.",
@@ -11,9 +11,8 @@
 			"titulo": "Cinema: estreias e festivais",
 			"hub": "/cinema/",
 			"itens": [
-				"artigos/estreias-nos-cinemas-novembro-2026",
+				"artigos/estreias-nos-cinemas-dezembro-2026",
 				"artigos/bruna-surfistinha-2",
-				"artigos/estreias-nos-cinemas-outubro-2026",
 				"artigos/proximos-lancamentos-paris-filmes",
 				"artigos/mostra-de-sao-paulo-2026-50-edicao-guia",
 				"artigos/feito-pipa-representa-o-brasil-no-oscar-2027",
@@ -24,9 +23,9 @@
 			"titulo": "Streaming: o que assistir",
 			"hub": "/series/",
 			"itens": [
+				"artigos/lancamentos-netflix-dezembro-2026",
+				"artigos/lancamentos-prime-video-dezembro-2026",
 				"artigos/melhores-streamings-no-brasil-2026",
-				"artigos/lancamentos-netflix-outubro-2026",
-				"artigos/lancamentos-prime-video-outubro-2026",
 				"artigos/melhores-series-da-netflix-em-2026",
 				"artigos/melhores-series-hbo-2026",
 				"artigos/series-classicas-warner-bros",
