@@ -1,11 +1,14 @@
 ---
 title: Dexter – 8ª e última temporada
-description: Séries
+description: "Crítica da 8ª e última temporada de Dexter: o encerramento confuso do serial killer de Miami e por que o final decepcionou tantos fãs."
+seoTitle: "Crítica de Dexter: 8ª e última temporada"
 pubDate: 2014-06-22
+updatedDate: 2026-12-14
 autor: ivanildo-pereira
 origem: arquivo
 legacyUrl: /oblogquenaoestavala/dexter-oitava-e-ultima-temporada/
-draft: true
+draft: false
+notaEditorial: "Texto de junho de 2014, republicado do acervo; escrito antes de Dexter: New Blood (2021)."
 obra: Dexter – 8ª e última temporada
 tipo: serie
 ficha:
@@ -36,16 +39,6 @@ ficha:
     - "James Manos, Jr."
 anoObra: 2007
 ---
-
-Séries
-
-**Publicado em** junho 22nd, 2014 | *por Ivanildo Pereira*
-
-0
-
-# DEXTER: Oitava e última temporada
-
--   [Tweet](http://twitter.com/share)
 
 ## Cotação: ★★ Regular
 
@@ -81,18 +74,4 @@ Na cena final do seriado, após o vermos navegando na direção de um furacão, 
 
 Essa é a verdadeira tragédia de Dexter: por um tempo, foi um ótimo seriado e investir na jornada desse estranho personagem era um processo fascinante. Após sofrer nas mãos dos roteiristas dos últimos anos do seriado, Dexter ficou parecendo um mendigo e os telespectadores que o acompanharam desde o começo não conseguem deixar de se perguntarem: *"O que aconteceu com esse cara?".*
 
-**Tags:** Dexter, Jennifer Carpenter, Michael C. Hall, Séries de TV
-
-#### About the Author
-
-Ivanildo Pereira Me formei em Ciências Biológicas mas o amor pelo cinema e pela arte falou mais alto. Depois estudei Jornalismo, tendo me formado em 2013 e escrevo sobre cinema desde 2010, após ter feito o curso Teoria, Linguagem e Crítica Cinematográfica do crítico Pablo Villaça. Literatura, música e cinema são meus maiores interesses…
-
-#### Related Posts
-
-##### GAME OF THRONES: Quarta Temporada →
-
-##### BOARDWALK EMPIRE: Terceira Temporada →
-
-##### MAD MEN: Sexta Temporada →
-
-##### GAME OF THRONES: Terceira Temporada →
+**Leia também:** [Crítica de Game of Thrones: 3ª temporada](/resenhas/game-of-thrones-3-temporada/) · [Crítica de Game of Thrones: 4ª temporada](/resenhas/game-of-thrones-4-temporada/)

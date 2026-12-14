@@ -1,11 +1,14 @@
 ---
 title: "Jurassic World: O Mundo dos Dinossauros"
-description: "Olá pipoqueiros e pipoqueiras, este é o terceiro texto da nova coluna aqui do **Arte com Pipoca**, **Cinema à Dois**, onde o casal **Marcos Antonio**…"
+description: "Crítica de Jurassic World (2015) em dose dupla: o casal da coluna Cinema a Dois discorda sobre dinossauros, ação e nostalgia da franquia."
+seoTitle: "Crítica de Jurassic World (2015)"
 pubDate: 2015-06-22
+updatedDate: 2026-12-14
 autor: marcos-antonio
 origem: arquivo
 legacyUrl: /cinema-a-dois-jurassic-world-o-mundo-dos-dinossauros/
-draft: true
+draft: false
+notaEditorial: "Texto de junho de 2015, em época de estreia; republicado do acervo."
 obra: "Jurassic World: O Mundo dos Dinossauros"
 tipo: filme
 ficha:
@@ -36,7 +39,7 @@ ficha:
 anoObra: 2015
 ---
 
-Olá pipoqueiros e pipoqueiras, este é o terceiro texto da nova coluna aqui do **Arte com Pipoca**, **Cinema à Dois**, onde o casal **Marcos Antonio** e **Mariana Silv**a vai relatar o ponto de vista de cada um sobre os filmes que assistem juntos, desta vez eles foram juntinhos ao cinema para assistir **Jurassic World – O Mundo dos Dinossauros**. Confira a opinião deles:
+Olá pipoqueiros e pipoqueiras, este é o terceiro texto da nova coluna aqui do **Arte com Pipoca**, **Cinema a Dois**, onde o casal **Marcos Antonio** e **Mariana Silva** vai relatar o ponto de vista de cada um sobre os filmes que assistem juntos, desta vez eles foram juntinhos ao cinema para assistir **Jurassic World – O Mundo dos Dinossauros**. Confira a opinião deles:
 
 ## Mariana Silva
 
@@ -59,3 +62,5 @@ A ação do filme está muito bem dosada, os dinossauros estão lindos e o parqu
 Gostei dos personagens, eu realmente me preocupava com eles, sofria nas cenas de tensão. Outro ponto positivo e que foi uma boa surpresa, o filme é sangrento, temos mortes, temos dinossauros atacando humanos (jurava que eles iam dosar nessa continuação).
 
 Para quem é fã da franquia, com certeza não vai se decepcionar com a continuação e para quem busca um bom filme pode ir tranquilo assistir **Jurassic World**, mas para aqueles que preferem um filme mais "cult" e inteligente, passem longe.
+
+**Leia também:** [Crítica de Godzilla (2014)](/resenhas/godzilla-2014/) · [Crítica de Star Wars: O Despertar da Força](/resenhas/star-wars-o-despertar-da-forca/)

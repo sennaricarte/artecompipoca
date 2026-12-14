@@ -1,11 +1,13 @@
 ---
 title: 10 séries canceladas sem final
-description: "O pesadelo de qualquer maníaco por série é quando sua série é cancelada, não é mesmo? Montamos uma lista com algumas séries que não tiveram…"
+description: "Dez séries canceladas sem final, de Jericho a Twin Peaks: listas de 2014 com spoilers sobre os desfechos que nunca vieram para os fãs."
 pubDate: 2014-09-10
+updatedDate: 2026-12-14
 autor: dhebora-ricarte
 origem: arquivo
 legacyUrl: /top-lista-10-series-canceladas-sem-final/
-draft: true
+draft: false
+notaEditorial: "Lista de setembro de 2014, republicada do acervo; algumas séries citadas ganharam continuações ou revivals depois disso."
 editoria: series
 ---
 
@@ -64,3 +66,5 @@ O canal FOX encomendou e levou ao ar uma série com uma proposta bastante origin
 Vale mencionar séries canceladas como: **Terra Nova**, **10 Things I Hate About You**, **Hellcats**, **Festlane**, **Felicity**, **Freaks and Geeks**, **Lie To Me**, **Joan Of Arcadia** e **Popular**, entre outras.
 
 Lembrando que se não fossem remakes, temporadas especiais e filmes, **Veronica Mars**, **Heroes**, **24 Horas**, **Entourage** estariam nesta lista de séries com "final semi-aberto". Faltou alguma? Comente mais séries que não tiveram um final…
+
+**Leia também:** [Os finais mais decepcionantes de seriados](/series/os-finais-mais-decepcionantes-de-seriados/) · [As melhores séries de todos os tempos](/series/as-melhores-series-de-todos-os-tempos/)

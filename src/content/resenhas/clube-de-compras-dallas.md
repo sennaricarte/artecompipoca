@@ -1,11 +1,13 @@
 ---
 title: Clube de Compras Dallas
-description: "Quando assisti a esse filme, no início do ano, publiquei na minha página no Facebook uma foto do seu pôster com o seguinte comentário: \"O filme mais…"
+description: "Crítica de Clube de Compras Dallas (2013): Matthew McConaughey e Jared Leto no drama sobre AIDS, preconceito e luta contra o sistema."
 pubDate: 2014-07-01
+updatedDate: 2026-12-14
 autor: gustavo-espeschit
 origem: arquivo
 legacyUrl: /especial-oscar-clube-de-compras-dallas/
-draft: true
+draft: false
+notaEditorial: "Texto de julho de 2014, em temporada de Oscar; republicado do acervo."
 obra: Clube de Compras Dallas
 tipo: filme
 ficha:
@@ -31,14 +33,6 @@ ficha:
   wikidataId: Q3520498
 anoObra: 2013
 ---
-
-***Elenco:** Matthew McConaughey, Jared Leto, Jennifer Garner, Dallar Roberts, Lawrence Turner*
-
-***Direção:** Jean-Marc Vallée*
-
-***Ano de Produção:** 2013*
-
-***Título original:** Dallas Buyers Club*
 
 Quando assisti a esse filme, no início do ano, publiquei na minha página no Facebook uma foto do seu pôster com o seguinte comentário: "O filme mais impactante sobre a AIDS desde *Filadélfia*." Obviamente isso suscitou uma leve discussão, com pessoas concordando e outras nem tanto, mas foi exatamente isso que eu senti sobre esse filme do diretor canadense **Jean-Marc Vallée**, de orçamento relativamente baixo se comparado com os grandes blockbusters da temporada, e que foi ganhando espaço nesta temporada de prêmios.
 
@@ -85,3 +79,5 @@ Melhor Ator (McConaughey)
 Melhor Ator Coadjuvante (Leto)
 
 Melhor Maquiagem e Cabelo
+
+**Leia também:** [Crítica de 12 Anos de Escravidão](/resenhas/12-anos-de-escravidao/) · [Crítica de Birdman (2014)](/resenhas/birdman-ou-a-inesperada-virtude-da-ignorancia/)

@@ -1,11 +1,13 @@
 ---
 title: Godzilla (2014)
-description: Cinema
+description: "Crítica de Godzilla (2014), de Gareth Edwards: o monstro gigante mostrado aos poucos, entre tensão, escala e frustração do público."
 pubDate: 2014-05-28
+updatedDate: 2026-12-14
 autor: ivanildo-pereira
 origem: arquivo
 legacyUrl: /oblogquenaoestavala/nos-cinemas-godzilla-2014/
-draft: true
+draft: false
+notaEditorial: "Texto de maio de 2014, em época de estreia nos cinemas; republicado do acervo."
 obra: Godzilla (2014)
 tipo: filme
 ficha:
@@ -36,18 +38,6 @@ ficha:
 anoObra: 2014
 ---
 
-<!-- CONFERIR: pubDate aproximada pelo primeiro snapshot do Wayback -->
-
-Cinema
-
-**Publicado em** maio 18th, 2014 | *por Ivanildo Pereira*
-
-0
-
-# Nos cinemas: GODZILLA (2014)
-
--   [Tweet](http://twitter.com/share)
-
 ## Cotação: ★★★ Bom
 
 *GRANDE E PEQUENO AO MESMO TEMPO*
@@ -72,18 +62,4 @@ E isso é frustrante, porque há muitas qualidades em "Godzilla". Este é o Godz
 
 Essas qualidades acabam se sobressaindo na meia hora final do filme, quando Gareth Edwards, finalmente, deixa o espectador ver aquilo que pagou para ver ao entrar na sessão: a destruição criada pela luta entre Godzilla e os MUTOs. Nessa meia hora, o filme existe e empolga. De certa forma, "Godzilla" é o oposto de "Círculo de Fogo" (Pacific Rim, 2013). Naquele filme, o diretor Guillermo Del Toro abraçou sem restrição o aspecto "história em quadrinhos" da narrativa sem levá-la a sério demais; não escalou grandes nomes, mas atores simpáticos para carregar a produção; e injetou nela apenas a dose necessária de drama para evitar que o filme se tornasse vazio. E fez uma homenagem deliciosa aos filmes de monstros gigantes, algo que este mediano "Godzilla" até tenta ser, mas só ocasionalmente consegue.
 
-**Tags:** Aaron Taylor-Johnson, Bryan Cranston, Ken Watanabe
-
-#### About the Author
-
-Ivanildo Pereira Me formei em Ciências Biológicas mas o amor pelo cinema e pela arte falou mais alto. Depois estudei Jornalismo, tendo me formado em 2013 e escrevo sobre cinema desde 2010, após ter feito o curso Teoria, Linguagem e Crítica Cinematográfica do crítico Pablo Villaça. Literatura, música e cinema são meus maiores interesses…
-
-#### Related Posts
-
-##### BREAKING BAD: Quinta e última temporada →
-
-##### BREAKING BAD: Quarta Temporada →
-
-##### KICK-ASS: QUEBRANDO TUDO (Kick-Ass, 2010) →
-
-##### BREAKING BAD: Terceira Temporada →
+**Leia também:** [Crítica de X-Men: Dias de um Futuro Esquecido](/resenhas/x-men-dias-de-um-futuro-esquecido/) · [Crítica de Star Wars: O Despertar da Força](/resenhas/star-wars-o-despertar-da-forca/)

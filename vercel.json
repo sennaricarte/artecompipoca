@@ -334,6 +334,11 @@
 			"permanent": true
 		},
 		{
+			"source": "/007-contra-spectre-critica-ii/",
+			"destination": "/resenhas/007-contra-spectre/",
+			"permanent": true
+		},
+		{
 			"source": "/20-maiores-atuacoes-femininas-da-historia-cinema/",
 			"destination": "/cinema/as-20-maiores-atuacoes-femininas-da-historia-do-cinema/",
 			"permanent": true
@@ -374,8 +379,33 @@
 			"permanent": true
 		},
 		{
+			"source": "/birdman-critica/",
+			"destination": "/resenhas/birdman-ou-a-inesperada-virtude-da-ignorancia/",
+			"permanent": true
+		},
+		{
+			"source": "/birdman-ou-a-inesperada-virtude-da-ignorancia-critica/",
+			"destination": "/resenhas/birdman-ou-a-inesperada-virtude-da-ignorancia/",
+			"permanent": true
+		},
+		{
 			"source": "/blue-jasmine-critica/",
 			"destination": "/resenhas/blue-jasmine/",
+			"permanent": true
+		},
+		{
+			"source": "/cinema-a-dois-jurassic-world-o-mundo-dos-dinossauros/",
+			"destination": "/resenhas/jurassic-world-o-mundo-dos-dinossauros/",
+			"permanent": true
+		},
+		{
+			"source": "/cinquenta-tons-de-cinza-critica/",
+			"destination": "/resenhas/cinquenta-tons-de-cinza/",
+			"permanent": true
+		},
+		{
+			"source": "/clube-de-compras-dallas-critica/",
+			"destination": "/resenhas/clube-de-compras-dallas/",
 			"permanent": true
 		},
 		{
@@ -394,6 +424,11 @@
 			"permanent": true
 		},
 		{
+			"source": "/critica-godzilla-2014/",
+			"destination": "/resenhas/godzilla-2014/",
+			"permanent": true
+		},
+		{
 			"source": "/dark-horse-apresenta/",
 			"destination": "/resenhas/dark-horse-apresenta/",
 			"permanent": true
@@ -404,13 +439,33 @@
 			"permanent": true
 		},
 		{
+			"source": "/e-o-vento-levou/",
+			"destination": "/resenhas/e-o-vento-levou/",
+			"permanent": true
+		},
+		{
 			"source": "/especial-oscar-a-malvada/",
 			"destination": "/resenhas/a-malvada/",
 			"permanent": true
 		},
 		{
+			"source": "/especial-oscar-birdman-ou-inesperada-virtude-da-ignorancia/",
+			"destination": "/resenhas/birdman-ou-a-inesperada-virtude-da-ignorancia/",
+			"permanent": true
+		},
+		{
+			"source": "/especial-oscar-clube-de-compras-dallas/",
+			"destination": "/resenhas/clube-de-compras-dallas/",
+			"permanent": true
+		},
+		{
 			"source": "/game-of-thrones-resenha-terceira-temporada/",
 			"destination": "/resenhas/game-of-thrones-3-temporada/",
+			"permanent": true
+		},
+		{
+			"source": "/garras-de-anjo-critica/",
+			"destination": "/resenhas/garras-de-anjo/",
 			"permanent": true
 		},
 		{
@@ -426,6 +481,11 @@
 		{
 			"source": "/hellblazer-infernal-habitos-perigosos/",
 			"destination": "/resenhas/hellblazer-infernal-habitos-perigosos/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/007-contra-spectre-critica-ii/",
+			"destination": "/resenhas/007-contra-spectre/",
 			"permanent": true
 		},
 		{
@@ -469,8 +529,33 @@
 			"permanent": true
 		},
 		{
+			"source": "/index.php/birdman-critica/",
+			"destination": "/resenhas/birdman-ou-a-inesperada-virtude-da-ignorancia/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/birdman-ou-a-inesperada-virtude-da-ignorancia-critica/",
+			"destination": "/resenhas/birdman-ou-a-inesperada-virtude-da-ignorancia/",
+			"permanent": true
+		},
+		{
 			"source": "/index.php/blue-jasmine-critica/",
 			"destination": "/resenhas/blue-jasmine/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/cinema-a-dois-jurassic-world-o-mundo-dos-dinossauros/",
+			"destination": "/resenhas/jurassic-world-o-mundo-dos-dinossauros/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/cinquenta-tons-de-cinza-critica/",
+			"destination": "/resenhas/cinquenta-tons-de-cinza/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/clube-de-compras-dallas-critica/",
+			"destination": "/resenhas/clube-de-compras-dallas/",
 			"permanent": true
 		},
 		{
@@ -489,6 +574,11 @@
 			"permanent": true
 		},
 		{
+			"source": "/index.php/critica-godzilla-2014/",
+			"destination": "/resenhas/godzilla-2014/",
+			"permanent": true
+		},
+		{
 			"source": "/index.php/dark-horse-apresenta/",
 			"destination": "/resenhas/dark-horse-apresenta/",
 			"permanent": true
@@ -499,13 +589,33 @@
 			"permanent": true
 		},
 		{
+			"source": "/index.php/e-o-vento-levou/",
+			"destination": "/resenhas/e-o-vento-levou/",
+			"permanent": true
+		},
+		{
 			"source": "/index.php/especial-oscar-a-malvada/",
 			"destination": "/resenhas/a-malvada/",
 			"permanent": true
 		},
 		{
+			"source": "/index.php/especial-oscar-birdman-ou-inesperada-virtude-da-ignorancia/",
+			"destination": "/resenhas/birdman-ou-a-inesperada-virtude-da-ignorancia/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/especial-oscar-clube-de-compras-dallas/",
+			"destination": "/resenhas/clube-de-compras-dallas/",
+			"permanent": true
+		},
+		{
 			"source": "/index.php/game-of-thrones-resenha-terceira-temporada/",
 			"destination": "/resenhas/game-of-thrones-3-temporada/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/garras-de-anjo-critica/",
+			"destination": "/resenhas/garras-de-anjo/",
 			"permanent": true
 		},
 		{
@@ -629,6 +739,11 @@
 			"permanent": true
 		},
 		{
+			"source": "/index.php/oblogquenaoestavala/dexter-oitava-e-ultima-temporada/",
+			"destination": "/resenhas/dexter-8-e-ultima-temporada/",
+			"permanent": true
+		},
+		{
 			"source": "/index.php/oblogquenaoestavala/filmes-do-outro-mundo-donnie-darko-2001/",
 			"destination": "/resenhas/donnie-darko-2001/",
 			"permanent": true
@@ -666,6 +781,16 @@
 		{
 			"source": "/index.php/oblogquenaoestavala/grandes-filmes-o-mestre-the-master-2012/",
 			"destination": "/resenhas/o-mestre-2012/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/oblogquenaoestavala/grandes-filmes-persona-1966/",
+			"destination": "/resenhas/persona-1966/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/oblogquenaoestavala/nos-cinemas-godzilla-2014/",
+			"destination": "/resenhas/godzilla-2014/",
 			"permanent": true
 		},
 		{
@@ -749,8 +874,18 @@
 			"permanent": true
 		},
 		{
+			"source": "/index.php/top-lista-10-series-canceladas-sem-final/",
+			"destination": "/series/10-series-canceladas-sem-final/",
+			"permanent": true
+		},
+		{
 			"source": "/index.php/top-lista-melhores-series-de-todos-os-tempos/",
 			"destination": "/series/as-melhores-series-de-todos-os-tempos/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/top-lista-os-finais-mais-decepcionantes-de-seriados/",
+			"destination": "/series/os-finais-mais-decepcionantes-de-seriados/",
 			"permanent": true
 		},
 		{
@@ -874,6 +1009,11 @@
 			"permanent": true
 		},
 		{
+			"source": "/oblogquenaoestavala/dexter-oitava-e-ultima-temporada/",
+			"destination": "/resenhas/dexter-8-e-ultima-temporada/",
+			"permanent": true
+		},
+		{
 			"source": "/oblogquenaoestavala/filmes-do-outro-mundo-donnie-darko-2001/",
 			"destination": "/resenhas/donnie-darko-2001/",
 			"permanent": true
@@ -911,6 +1051,16 @@
 		{
 			"source": "/oblogquenaoestavala/grandes-filmes-o-mestre-the-master-2012/",
 			"destination": "/resenhas/o-mestre-2012/",
+			"permanent": true
+		},
+		{
+			"source": "/oblogquenaoestavala/grandes-filmes-persona-1966/",
+			"destination": "/resenhas/persona-1966/",
+			"permanent": true
+		},
+		{
+			"source": "/oblogquenaoestavala/nos-cinemas-godzilla-2014/",
+			"destination": "/resenhas/godzilla-2014/",
 			"permanent": true
 		},
 		{
@@ -994,8 +1144,18 @@
 			"permanent": true
 		},
 		{
+			"source": "/top-lista-10-series-canceladas-sem-final/",
+			"destination": "/series/10-series-canceladas-sem-final/",
+			"permanent": true
+		},
+		{
 			"source": "/top-lista-melhores-series-de-todos-os-tempos/",
 			"destination": "/series/as-melhores-series-de-todos-os-tempos/",
+			"permanent": true
+		},
+		{
+			"source": "/top-lista-os-finais-mais-decepcionantes-de-seriados/",
+			"destination": "/series/os-finais-mais-decepcionantes-de-seriados/",
 			"permanent": true
 		},
 		{

@@ -1,11 +1,14 @@
 ---
 title: Birdman (ou A Inesperada Virtude da Ignorância)
-description: Incômodo. Irritante. Metafórico. Chato. Supreendente.
+description: "Crítica de Birdman (2014), de Alejandro G. Iñárritu: Michael Keaton entre o ego, o teatro e o Oscar, num filme para amar ou odiar."
+seoTitle: "Crítica de Birdman (2014)"
 pubDate: 2015-02-11
+updatedDate: 2026-12-14
 autor: gustavo-espeschit
 origem: arquivo
 legacyUrl: /especial-oscar-birdman-ou-inesperada-virtude-da-ignorancia/
-draft: true
+draft: false
+notaEditorial: "Texto de fevereiro de 2015, às vésperas do Oscar; republicado do acervo."
 obra: Birdman (ou A Inesperada Virtude da Ignorância)
 tipo: filme
 ficha:
@@ -35,14 +38,6 @@ ficha:
   wikidataId: Q13255497
 anoObra: 2014
 ---
-
-**Elenco:** Michael Douglas, Zach Galifianakis, Edward Norton, Andrea Riseborough, Amy Ryan, Emma Stone, Naomi Watts Alejandro G. Iñáritu.
-
-**Ano de Produção:** 2014
-
-**Duração:** 120 minutos
-
-**Título original:** Birdman or (The Unexpected Virtue of Ignorance)
 
 Incômodo. Irritante. Metafórico. Chato. Supreendente.
 
@@ -77,3 +72,5 @@ Birdman  concorre nas categorias
 -   Melhor Fotografia
 -   Melhor Edição de Som
 -   Melhor Mixagem de Som
+
+**Leia também:** [Crítica de Whiplash: Em Busca da Perfeição](/resenhas/whiplash-em-busca-da-perfeicao/) · [Crítica de La La Land (2016)](/resenhas/la-la-land-2016/)
