@@ -181,6 +181,62 @@
 	color: var(--color-muted);
 }
 
+/* Tabelas do Markdown: moldura, cabeçalho em destaque, linhas zebradas e rolagem horizontal no celular. */
+.conteudo .tabela-wrap {
+	margin: 1.75rem 0;
+	overflow-x: auto;
+	border: 1px solid rgba(255, 255, 255, 0.12);
+	border-radius: 0.75rem;
+	background: var(--color-surface);
+}
+
+.conteudo .tabela-wrap:focus-visible {
+	outline: 2px solid var(--color-pipoca);
+	outline-offset: 2px;
+}
+
+.conteudo table {
+	width: 100%;
+	min-width: 30rem;
+	border-collapse: collapse;
+	font-size: 0.95rem;
+	line-height: 1.5;
+}
+
+.conteudo th,
+.conteudo td {
+	padding: 0.75rem 1rem;
+	text-align: left;
+	vertical-align: top;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.conteudo th {
+	font-size: 0.8rem;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	color: var(--color-pipoca);
+	background: rgba(255, 200, 61, 0.08);
+	border-bottom: 1px solid rgba(255, 200, 61, 0.35);
+	white-space: nowrap;
+}
+
+.conteudo th:first-child,
+.conteudo td:first-child {
+	min-width: 10rem;
+	font-weight: 600;
+	color: var(--color-text);
+}
+
+.conteudo tbody tr:nth-child(even) {
+	background: rgba(255, 255, 255, 0.03);
+}
+
+.conteudo tbody tr:last-child td {
+	border-bottom: 0;
+}
+
 .post-share__sticky {
 	position: sticky;
 	top: calc(var(--altura-header) + 1.5rem);
