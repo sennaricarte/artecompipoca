@@ -4,6 +4,7 @@ import mdx from '@astrojs/mdx';
 import { unified } from '@astrojs/markdown-remark';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
+import rehypeTabelas from './src/lib/rehype-tabelas.mjs';
 import remarkMinifichas, {
 	flushMinifichaWarnings,
 } from './src/lib/remark-minifichas.mjs';
@@ -17,7 +18,10 @@ export default defineConfig({
 		inlineStylesheets: 'always',
 	},
 	markdown: {
-		processor: unified({ remarkPlugins: [remarkMinifichas] }),
+		processor: unified({
+			remarkPlugins: [remarkMinifichas],
+			rehypePlugins: [rehypeTabelas],
+		}),
 	},
 	integrations: [
 		mdx(),
