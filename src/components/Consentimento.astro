@@ -1,0 +1,208 @@
+---
+import { gtmId } from '../lib/gtm';
+---
+
+{
+	gtmId && (
+		<>
+			<div
+				id="consentimento-banner"
+				role="region"
+				aria-label="Preferências de cookies"
+				hidden
+				class="fixed inset-x-0 bottom-0 z-50 border-t border-white/10 bg-surface"
+			>
+				<div class="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-4 md:flex-row md:items-center md:justify-between md:px-6">
+					<p class="max-w-2xl text-sm leading-relaxed text-text">
+						Usamos cookies de medição (Google Analytics via Google Tag
+						Manager) só para entender quais textos são lidos. Eles só são
+						ativados se você aceitar. Saiba mais na{' '}
+						<a
+							href="/politica-de-privacidade/"
+							class="text-pipoca underline underline-offset-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pipoca"
+						>
+							política de privacidade
+						</a>
+						.
+					</p>
+					<div class="flex shrink-0 flex-wrap gap-2">
+						<button
+							type="button"
+							id="consentimento-aceitar"
+							class="rounded bg-pipoca px-4 py-2 text-sm font-bold text-bg transition-opacity hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pipoca"
+						>
+							Aceitar
+						</button>
+						<button
+							type="button"
+							id="consentimento-recusar"
+							class="rounded border border-white/25 px-4 py-2 text-sm font-medium text-text transition-colors hover:border-pipoca hover:text-pipoca focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-pipoca"
+						>
+							Recusar
+						</button>
+					</div>
+				</div>
+			</div>
+			<script is:inline define:vars={{ gtmId }}>
+				(function () {
+					var CHAVE = 'artecompipoca-consentimento';
+					var banner = document.getElementById('consentimento-banner');
+					var btnAceitar = document.getElementById('consentimento-aceitar');
+					var btnRecusar = document.getElementById('consentimento-recusar');
+					if (!banner || !btnAceitar || !btnRecusar) return;
+
+					window.dataLayer = window.dataLayer || [];
+					function gtag() {
+						window.dataLayer.push(arguments);
+					}
+
+					// Consent Mode v2: tudo negado antes de qualquer tag carregar.
+					// Só analytics_storage é concedido no aceite; publicidade
+					// continua negada (o site não veicula anúncios).
+					gtag('consent', 'default', {
+						ad_storage: 'denied',
+						ad_user_data: 'denied',
+						ad_personalization: 'denied',
+						analytics_storage: 'denied',
+						functionality_storage: 'granted',
+						security_storage: 'granted',
+						wait_for_update: 500,
+					});
+
+					var estado = null;
+					try {
+						estado = window.localStorage.getItem(CHAVE);
+					} catch (e) {
+						estado = null;
+					}
+					var gtmCarregado = false;
+
+					function apagarCookiesMedicao() {
+						var nomes = document.cookie
+							.split(';')
+							.map(function (parte) {
+								return parte.split('=')[0].trim();
+							})
+							.filter(function (nome) {
+								return /^(_ga|_gid|_gat)/.test(nome);
+							});
+						var dominios = [
+							'',
+							'; domain=' + window.location.hostname,
+							'; domain=.' + window.location.hostname,
+						];
+						nomes.forEach(function (nome) {
+							dominios.forEach(function (dominio) {
+								document.cookie =
+									nome +
+									'=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' +
+									dominio;
+							});
+						});
+					}
+
+					function carregarGtm() {
+						if (gtmCarregado) return;
+						gtmCarregado = true;
+						window.dataLayer.push({
+							'gtm.start': new Date().getTime(),
+							event: 'gtm.js',
+						});
+						var script = document.createElement('script');
+						script.async = true;
+						script.src =
+							'https://www.googletagmanager.com/gtm.js?id=' +
+							encodeURIComponent(gtmId);
+						document.head.appendChild(script);
+					}
+
+					function aplicar(novoEstado, salvar) {
+						estado = novoEstado;
+						if (salvar) {
+							try {
+								window.localStorage.setItem(CHAVE, novoEstado);
+							} catch (e) {}
+						}
+						if (novoEstado === 'aceito') {
+							gtag('consent', 'update', {
+								analytics_storage: 'granted',
+							});
+							carregarGtm();
+						} else {
+							gtag('consent', 'update', {
+								analytics_storage: 'denied',
+								ad_storage: 'denied',
+								ad_user_data: 'denied',
+								ad_personalization: 'denied',
+							});
+							apagarCookiesMedicao();
+							// Limite residual: se o GTM já carregou nesta sessão, o
+							// script não é removido da página, mas o consentimento
+							// negado para a medição, os cookies são apagados, os
+							// eventos abaixo param e as próximas páginas não
+							// carregam o GTM sem um novo aceite.
+						}
+						banner.hidden = true;
+					}
+
+					btnAceitar.addEventListener('click', function () {
+						aplicar('aceito', true);
+					});
+					btnRecusar.addEventListener('click', function () {
+						aplicar('recusado', true);
+					});
+
+					// Revogar/alterar depois: link "Preferências de cookies" no rodapé.
+					document.addEventListener('click', function (evento) {
+						var alvo = evento.target.closest('[data-abrir-consentimento]');
+						if (alvo) {
+							banner.hidden = false;
+							btnAceitar.focus();
+							return;
+						}
+						if (estado !== 'aceito' || !gtmCarregado) return;
+						var compartilhar = evento.target.closest(
+							'[data-evento-compartilhar]',
+						);
+						if (compartilhar) {
+							window.dataLayer.push({
+								event: 'click_compartilhar',
+								rede: compartilhar.getAttribute('data-evento-compartilhar'),
+								pagina: window.location.pathname,
+							});
+							return;
+						}
+						var social = evento.target.closest('[data-evento-social]');
+						if (social) {
+							window.dataLayer.push({
+								event: 'click_social',
+								rede: social.getAttribute('data-evento-social'),
+								pagina: window.location.pathname,
+							});
+							return;
+						}
+						var link = evento.target.closest('a[href]');
+						if (
+							link &&
+							(link.href.indexOf('https://wa.me/') === 0 ||
+								link.href.indexOf('https://api.whatsapp.com/') === 0)
+						) {
+							window.dataLayer.push({
+								event: 'click_whatsapp',
+								pagina: window.location.pathname,
+							});
+						}
+					});
+
+					if (estado === 'aceito') {
+						aplicar('aceito', false);
+					} else if (estado === 'recusado') {
+						banner.hidden = true;
+					} else {
+						banner.hidden = false;
+					}
+				})();
+			</script>
+		</>
+	)
+}

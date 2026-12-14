@@ -2,9 +2,9 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import { site } from '../data/site';
-import { formatarData } from '../lib/conteudo';
 
-const atualizacao = formatarData(new Date());
+// Data fixa da última revisão do texto (não muda a cada build).
+const atualizacao = '14 de dezembro de 2026';
 ---
 
 <BaseLayout
@@ -55,10 +55,27 @@ const atualizacao = formatarData(new Date());
 			</section>
 
 			<section aria-labelledby="cookies">
-				<h2 id="cookies">Cookies</h2>
+				<h2 id="cookies">Cookies e medição de audiência</h2>
 				<p>
-					O site atualmente não usa cookies próprios nem de terceiros para
-					rastreamento.
+					O site pode usar medição de audiência opcional, por meio do
+					Google Tag Manager e do Google Analytics, para entender quais
+					textos são lidos. Essa medição só é ativada com o seu
+					consentimento: nenhum script de medição é carregado e nenhum
+					cookie de medição (como os cookies _ga do Google Analytics) é
+					criado antes do seu aceite no aviso de cookies.
+				</p>
+				<p>
+					Se você recusar, ou enquanto a medição não estiver ativada no
+					site, nada é coletado para fins de audiência e o site funciona
+					normalmente, sem cookies de rastreamento. Não usamos cookies
+					de publicidade.
+				</p>
+				<p>
+					Você pode mudar de ideia a qualquer momento pelo link
+					“Preferências de cookies” no rodapé (visível quando a medição
+					estiver ativa). Ao recusar depois de ter aceitado, os cookies
+					de medição são apagados do seu navegador e a coleta para nas
+					páginas seguintes.
 				</p>
 			</section>
 
