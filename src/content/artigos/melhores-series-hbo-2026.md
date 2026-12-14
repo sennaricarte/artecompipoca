@@ -1,6 +1,6 @@
 ---
 title: "Melhores séries da HBO em 2026: de Hacks a House of the Dragon"
-seoTitle: "Melhores séries da HBO em 2026: Hacks, Euphoria, House of the Dragon e mais"
+seoTitle: "Melhores séries da HBO em 2026: Hacks, Euphoria e House of the Dragon"
 description: "O Cavaleiro dos Sete Reinos, Hacks, Euphoria e House of the Dragon: as melhores séries originais da HBO lançadas em 2026, com datas, notas e avaliações."
 pubDate: 2026-10-01T09:00:00-03:00
 autor: redacao

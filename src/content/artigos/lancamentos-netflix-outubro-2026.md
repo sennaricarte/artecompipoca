@@ -1,6 +1,6 @@
 ---
 title: "Lançamentos da Netflix em outubro de 2026: Lupin, A Diplomata e maratona de terror"
-seoTitle: "Lançamentos da Netflix em outubro de 2026: as principais séries e filmes"
+seoTitle: "Lançamentos da Netflix em outubro de 2026: séries e filmes"
 description: "Lupin, A Diplomata, A Leste do Éden, Anora, Pecadores e muito terror para o Halloween: os principais lançamentos da Netflix em outubro de 2026."
 pubDate: 2026-09-28T12:00:00-03:00
 autor: redacao

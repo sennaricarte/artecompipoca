@@ -1,6 +1,6 @@
 ---
 title: "Lançamentos da Paris Filmes nos cinemas: setembro a novembro de 2026"
-seoTitle: "Lançamentos Paris Filmes setembro a novembro 2026: A Queda 2, Zona Zero, Jogos Vorazes"
+seoTitle: "Lançamentos Paris Filmes 2026: A Queda 2, Zona Zero e mais"
 description: "A Queda 2, Zona Zero, One Piece, As Dez Vantagens, Feito Pipa e Jogos Vorazes: os lançamentos da Paris Filmes nos cinemas brasileiros em setembro, outubro e novembro de 2026."
 pubDate: 2026-09-17T16:00:00.000Z
 autor: redacao

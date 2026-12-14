@@ -1,6 +1,6 @@
 ---
 title: "Os melhores filmes de terror para assistir no Halloween"
-seoTitle: "Melhores filmes de terror para o Halloween: de clássicos a lançamentos recentes"
+seoTitle: "Melhores filmes de terror para o Halloween: clássicos e recentes"
 description: "De O Iluminado e O Exorcista a Hereditário e A Substância: os melhores filmes de terror para maratonar no Halloween, separados por tipo de medo."
 pubDate: 2026-10-01T12:00:00-03:00
 autor: redacao

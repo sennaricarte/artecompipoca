@@ -1,6 +1,6 @@
 ---
 title: "Crítica: La La Land (2016) e a melancolia agridoce do sonho"
-seoTitle: "Crítica de La La Land (2016): análise, final explicado e números musicais"
+seoTitle: "Crítica de La La Land (2016): análise e final explicado"
 description: "Análise de La La Land (2016), de Damien Chazelle: a química entre Emma Stone e Ryan Gosling, as homenagens aos musicais clássicos e o desfecho agridoce."
 pubDate: 2026-10-07T19:00:00-03:00
 autor: senna-ricarte

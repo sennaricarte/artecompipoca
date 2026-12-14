@@ -196,7 +196,10 @@ const autores = defineCollection({
 		id: z.string(),
 		nome: z.string(),
 		bio: z.string(),
-		avatar: z.string().optional(),
+		/** Foto real do autor em public/ (ex.: /autores/senna-ricarte.jpg). */
+		foto: z.string().optional(),
+		/** Perfis oficiais do autor (só URLs reais cadastradas; nunca inventar). */
+		sameAs: z.array(z.string().url()).optional(),
 	}),
 });
 

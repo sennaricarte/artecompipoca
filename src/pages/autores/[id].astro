@@ -16,6 +16,7 @@ import {
 } from '../../lib/conteudo';
 import { getResumoAutor } from '../../lib/autores';
 import { Image } from 'astro:assets';
+import { autorLd } from '../../lib/entidade';
 
 export async function getStaticPaths() {
 	const [artigos, resenhas, autores] = await Promise.all([
@@ -65,19 +66,21 @@ const site = Astro.site ?? new URL('https://artecompipoca.net');
 const pageUrl = new URL(`/autores/${autor.id}/`, site).href;
 
 const resumo = await getResumoAutor(autor.id, autor.data.bio ?? '');
-const person: Record<string, unknown> = {
-	'@type': 'Person',
-	name: autor.data.nome,
-	url: pageUrl,
-};
-if (resumo.bioCompleta) {
-	person.description = resumo.bioCompleta;
-}
+// Redação é assinatura coletiva: mainEntity Organization, não Person.
+const entidade = autorLd({
+	id: autor.id,
+	nome: autor.data.nome,
+	bio: resumo.bioCompleta || undefined,
+	foto: autor.data.foto,
+	sameAs: autor.data.sameAs,
+});
 
 const profileLd = {
 	'@context': 'https://schema.org',
 	'@type': 'ProfilePage',
-	mainEntity: person,
+	'@id': `${pageUrl}#profilepage`,
+	url: pageUrl,
+	mainEntity: entidade,
 };
 
 const descricao = resumo.bioCompleta || `Textos de ${autor.data.nome} no Arte Com Pipoca.`;
