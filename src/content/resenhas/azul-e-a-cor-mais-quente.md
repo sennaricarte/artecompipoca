@@ -1,11 +1,14 @@
 ---
+
 title: Azul é a Cor Mais Quente
-description: "Como interpretar o fato de \"faltar algo no coração\"? E quando vocês são objetos do olhar de alguém, trocam olhares ou se cruzam espontaneamente, como…"
+description: "Crítica de Azul é a Cor Mais Quente (2013): Adèle, Emma e o amor à primeira vista no romance de Abdellatif Kechiche vencedor da Palma de Ouro."
 pubDate: 2014-05-13
+updatedDate: 2026-12-21
 autor: welenson-castro
 origem: arquivo
 legacyUrl: /azul-e-a-cor-mais-quente-critica/
-draft: true
+draft: false
+notaEditorial: "Texto de maio de 2014, republicado do acervo."
 obra: Azul é a Cor Mais Quente
 tipo: filme
 ficha:
@@ -59,4 +62,4 @@ Enfim, seja como for, o é inegável é que se trata de uma grande obra. Um gran
 
 É, sim, um filme polêmico pelo roteiro e pela maneira como foi filmado, com destaque para uma câmera precisa ao longo das 3 horas do longa-metragem, com diálogos intensos, que dão ao filme um "que" de sensual, marcado por cenas fortíssimas de sexo (de longas durações) e atuações estupendas das duas atrizes Adèle (Adèle Exarchopoulos) e Emma (Léa Seydoux) , mas que não merece, de forma alguma, ser classificado como um filme de lésbicas, até mesmo porque se fosse contado entre um homem e mulher teria, sem dúvidas, a mesma grandeza.
 
-Saiba mais sobre Azul é a Cor Mais Quente.
+**Leia também:** [Crítica de Hoje Eu Quero Voltar Sozinho (2014)](/resenhas/hoje-eu-quero-voltar-sozinho/) · [Crítica de Persona (1966)](/resenhas/persona-1966/)

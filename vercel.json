@@ -339,6 +339,11 @@
 			"permanent": true
 		},
 		{
+			"source": "/10-filmes-de-horror-que-voce-nao-pode-perder/",
+			"destination": "/cinema/10-filmes-de-horror-que-voce-nao-pode-perder/",
+			"permanent": true
+		},
+		{
 			"source": "/20-maiores-atuacoes-femininas-da-historia-cinema/",
 			"destination": "/cinema/as-20-maiores-atuacoes-femininas-da-historia-do-cinema/",
 			"permanent": true
@@ -361,6 +366,16 @@
 		{
 			"source": "/anos-incriveis/",
 			"destination": "/resenhas/anos-incriveis/",
+			"permanent": true
+		},
+		{
+			"source": "/arquivo-x-ainda-queremos-acreditar-na-nostalgia-da-tv-e-do-cinema/",
+			"destination": "/cinema/arquivo-x-ainda-queremos-acreditar-na-nostalgia-da-tv-e-do-cinema/",
+			"permanent": true
+		},
+		{
+			"source": "/azul-e-a-cor-mais-quente-critica/",
+			"destination": "/resenhas/azul-e-a-cor-mais-quente/",
 			"permanent": true
 		},
 		{
@@ -391,6 +406,16 @@
 		{
 			"source": "/blue-jasmine-critica/",
 			"destination": "/resenhas/blue-jasmine/",
+			"permanent": true
+		},
+		{
+			"source": "/boyhood-o-tempo-como-grande-pano-de-fundo/",
+			"destination": "/resenhas/boyhood-o-tempo-como-grande-pano-de-fundo/",
+			"permanent": true
+		},
+		{
+			"source": "/capitao-america-guerra-civil-critica/",
+			"destination": "/resenhas/capitao-america-guerra-civil/",
 			"permanent": true
 		},
 		{
@@ -434,6 +459,11 @@
 			"permanent": true
 		},
 		{
+			"source": "/demolidor-resenha-2a-temporada/",
+			"destination": "/resenhas/demolidor-2-temporada/",
+			"permanent": true
+		},
+		{
 			"source": "/dicas-de-quadrinhos-superman-uma-nacao-dividida/",
 			"destination": "/quadrinhos/dicas-de-quadrinhos-superman-uma-nacao-dividida/",
 			"permanent": true
@@ -474,6 +504,11 @@
 			"permanent": true
 		},
 		{
+			"source": "/hannibal-2a-temporada-imperdivel/",
+			"destination": "/resenhas/hannibal-2-temporada/",
+			"permanent": true
+		},
+		{
 			"source": "/hayden-christensen-e-a-maldicao-do-ator-pop/",
 			"destination": "/cinema/hayden-christensen-e-a-maldicao-do-ator-pop/",
 			"permanent": true
@@ -486,6 +521,11 @@
 		{
 			"source": "/index.php/007-contra-spectre-critica-ii/",
 			"destination": "/resenhas/007-contra-spectre/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/10-filmes-de-horror-que-voce-nao-pode-perder/",
+			"destination": "/cinema/10-filmes-de-horror-que-voce-nao-pode-perder/",
 			"permanent": true
 		},
 		{
@@ -511,6 +551,16 @@
 		{
 			"source": "/index.php/anos-incriveis/",
 			"destination": "/resenhas/anos-incriveis/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/arquivo-x-ainda-queremos-acreditar-na-nostalgia-da-tv-e-do-cinema/",
+			"destination": "/cinema/arquivo-x-ainda-queremos-acreditar-na-nostalgia-da-tv-e-do-cinema/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/azul-e-a-cor-mais-quente-critica/",
+			"destination": "/resenhas/azul-e-a-cor-mais-quente/",
 			"permanent": true
 		},
 		{
@@ -541,6 +591,16 @@
 		{
 			"source": "/index.php/blue-jasmine-critica/",
 			"destination": "/resenhas/blue-jasmine/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/boyhood-o-tempo-como-grande-pano-de-fundo/",
+			"destination": "/resenhas/boyhood-o-tempo-como-grande-pano-de-fundo/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/capitao-america-guerra-civil-critica/",
+			"destination": "/resenhas/capitao-america-guerra-civil/",
 			"permanent": true
 		},
 		{
@@ -584,6 +644,11 @@
 			"permanent": true
 		},
 		{
+			"source": "/index.php/demolidor-resenha-2a-temporada/",
+			"destination": "/resenhas/demolidor-2-temporada/",
+			"permanent": true
+		},
+		{
 			"source": "/index.php/dicas-de-quadrinhos-superman-uma-nacao-dividida/",
 			"destination": "/quadrinhos/dicas-de-quadrinhos-superman-uma-nacao-dividida/",
 			"permanent": true
@@ -621,6 +686,11 @@
 		{
 			"source": "/index.php/grande-beleza-critica/",
 			"destination": "/resenhas/a-grande-beleza/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/hannibal-2a-temporada-imperdivel/",
+			"destination": "/resenhas/hannibal-2-temporada/",
 			"permanent": true
 		},
 		{
@@ -794,6 +864,21 @@
 			"permanent": true
 		},
 		{
+			"source": "/index.php/oblogquenaoestavala/nos-cinemas-hoje-eu-quero-voltar-sozinho-2014/",
+			"destination": "/resenhas/hoje-eu-quero-voltar-sozinho/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/oblogquenaoestavala/nos-cinemas-no-limite-do-amanha-edge-of-tomorrow-2014/",
+			"destination": "/resenhas/no-limite-do-amanha/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/oblogquenaoestavala/nos-cinemas-planeta-dos-macacos-o-confronto-dawn-of-the-planet-of-the-apes-2014/",
+			"destination": "/resenhas/planeta-dos-macacos-o-confronto/",
+			"permanent": true
+		},
+		{
 			"source": "/index.php/oblogquenaoestavala/nos-cinemas-transformers-a-era-da-extincao-transformers-age-of-extinction-2014/",
 			"destination": "/resenhas/transformers-a-era-da-extincao/",
 			"permanent": true
@@ -801,6 +886,11 @@
 		{
 			"source": "/index.php/oblogquenaoestavala/nos-cinemas-x-men-dias-de-um-futuro-esquecido-x-men-days-of-future-past-2014/",
 			"destination": "/resenhas/x-men-dias-de-um-futuro-esquecido/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/operacao-big-hero/",
+			"destination": "/resenhas/operacao-big-hero/",
 			"permanent": true
 		},
 		{
@@ -821,6 +911,11 @@
 		{
 			"source": "/index.php/preacher-critica/",
 			"destination": "/resenhas/preacher/",
+			"permanent": true
+		},
+		{
+			"source": "/index.php/resenha-de-seriado-house-cards-segunda-temporada/",
+			"destination": "/resenhas/house-of-cards-2-temporada/",
 			"permanent": true
 		},
 		{
@@ -1064,6 +1159,21 @@
 			"permanent": true
 		},
 		{
+			"source": "/oblogquenaoestavala/nos-cinemas-hoje-eu-quero-voltar-sozinho-2014/",
+			"destination": "/resenhas/hoje-eu-quero-voltar-sozinho/",
+			"permanent": true
+		},
+		{
+			"source": "/oblogquenaoestavala/nos-cinemas-no-limite-do-amanha-edge-of-tomorrow-2014/",
+			"destination": "/resenhas/no-limite-do-amanha/",
+			"permanent": true
+		},
+		{
+			"source": "/oblogquenaoestavala/nos-cinemas-planeta-dos-macacos-o-confronto-dawn-of-the-planet-of-the-apes-2014/",
+			"destination": "/resenhas/planeta-dos-macacos-o-confronto/",
+			"permanent": true
+		},
+		{
 			"source": "/oblogquenaoestavala/nos-cinemas-transformers-a-era-da-extincao-transformers-age-of-extinction-2014/",
 			"destination": "/resenhas/transformers-a-era-da-extincao/",
 			"permanent": true
@@ -1071,6 +1181,11 @@
 		{
 			"source": "/oblogquenaoestavala/nos-cinemas-x-men-dias-de-um-futuro-esquecido-x-men-days-of-future-past-2014/",
 			"destination": "/resenhas/x-men-dias-de-um-futuro-esquecido/",
+			"permanent": true
+		},
+		{
+			"source": "/operacao-big-hero/",
+			"destination": "/resenhas/operacao-big-hero/",
 			"permanent": true
 		},
 		{
@@ -1091,6 +1206,11 @@
 		{
 			"source": "/preacher-critica/",
 			"destination": "/resenhas/preacher/",
+			"permanent": true
+		},
+		{
+			"source": "/resenha-de-seriado-house-cards-segunda-temporada/",
+			"destination": "/resenhas/house-of-cards-2-temporada/",
 			"permanent": true
 		},
 		{

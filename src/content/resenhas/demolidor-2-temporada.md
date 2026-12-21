@@ -1,11 +1,15 @@
 ---
+
 title: Demolidor – 2ª temporada
-description: "I am Daredevil!!"
+description: "Crítica da 2ª temporada de Demolidor: Matt Murdock entre Frank Castle e Elektra na temporada que consagrou a série da Marvel na Netflix."
+seoTitle: "Crítica de Demolidor: 2ª temporada"
 pubDate: 2016-03-22
+updatedDate: 2026-12-21
 autor: lu-guimaraes
 origem: arquivo
 legacyUrl: /demolidor-resenha-2a-temporada/
-draft: true
+draft: false
+notaEditorial: "Texto de março de 2016, republicado do acervo."
 obra: Demolidor – 2ª temporada
 tipo: serie
 ficha:
@@ -49,4 +53,4 @@ Claro, que esses novos elementos só funcionaram por causa do elenco base Karen 
 
 Com cada episódio servido de escada para um fim de temporada magnífico, Demolidor já pode ser considerado ao lado Jessica Jones, a melhor série já criada pela Netflix.
 
-Curta a página na série [aqui](https://www.facebook.com/daredevildemolidorbrasil/?fref=ts).
+**Leia também:** [Crítica de Capitão América: Guerra Civil (2016)](/resenhas/capitao-america-guerra-civil/) · [As melhores séries de todos os tempos](/series/as-melhores-series-de-todos-os-tempos/)

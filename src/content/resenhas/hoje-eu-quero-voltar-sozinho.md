@@ -1,11 +1,14 @@
 ---
+
 title: Hoje Eu Quero Voltar Sozinho
-description: Cinema
+description: "Crítica de Hoje Eu Quero Voltar Sozinho (2014): o romance de Daniel Ribeiro sobre Leonardo, a cegueira, a autonomia e o primeiro amor."
 pubDate: 2014-05-16
+updatedDate: 2026-12-21
 autor: ivanildo-pereira
 origem: arquivo
 legacyUrl: /oblogquenaoestavala/nos-cinemas-hoje-eu-quero-voltar-sozinho-2014/
-draft: true
+draft: false
+notaEditorial: "Texto de maio de 2014, republicado do acervo."
 obra: Hoje Eu Quero Voltar Sozinho
 tipo: filme
 ficha:
@@ -31,16 +34,6 @@ ficha:
 anoObra: 2014
 ---
 
-Cinema
-
-**Publicado em** maio 16th, 2014 | *por Ivanildo Pereira*
-
-1
-
-# Nos cinemas: HOJE EU QUERO VOLTAR SOZINHO (2014)
-
--   [Tweet](http://twitter.com/share)
-
 ## Cotação: ★★★★★ Excelente
 
 *APRENDENDO A VER*
@@ -61,18 +54,4 @@ Além de ser filmado com inteligência, outra grande qualidade de "Hoje Eu Quero
 
 Ao longo do filme os personagens do filme nos surpreendem, assim como foi uma surpresa a mudança da nossa percepção sobre o protagonista naquela cena inicial. Mudanças e surpresas fazem parte da experiência da juventude, a fase das descobertas na qual, enfim, decidimos o que vamos querer ser para o resto da vida. "Hoje Eu Quero Voltar Sozinho" capta esse processo de maneira perfeita e é contado com sensibilidade, humor e carinho por seus personagens. É a história de alguém aprendendo sobre quem realmente é e do que gosta, e muitas vezes, esse é o tipo mais emocionante de história.
 
-**Tags:** Cinema nacional
-
-#### About the Author
-
-Ivanildo Pereira Me formei em Ciências Biológicas mas o amor pelo cinema e pela arte falou mais alto. Depois estudei Jornalismo, tendo me formado em 2013 e escrevo sobre cinema desde 2010, após ter feito o curso Teoria, Linguagem e Crítica Cinematográfica do crítico Pablo Villaça. Literatura, música e cinema são meus maiores interesses…
-
-#### Related Posts
-
-##### Nos cinemas: PRAIA DO FUTURO (2014) →
-
-##### TATUAGEM (2013) →
-
-##### Nos cinemas: FLORES RARAS (2013) →
-
-##### Nos cinemas: FAROESTE CABOCLO (2013) →
+**Leia também:** [Crítica de Azul é a Cor Mais Quente (2013)](/resenhas/azul-e-a-cor-mais-quente/) · [Crítica de Ainda Estou Aqui](/resenhas/ainda-estou-aqui/)
