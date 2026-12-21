@@ -1,11 +1,15 @@
 ---
+
 title: House of Cards – 2ª temporada
-description: "O fato do protagonista da série quebrar a quarta parede, e nos dar acesso aos seus pensamentos e planos, é mais do que apenas um diferencial da…"
+description: "Crítica da 2ª temporada de House of Cards: Raymond Tusk faz Frank Underwood suar a camisa pela primeira vez no jogo de poder de Washington."
+seoTitle: "Crítica de House of Cards: 2ª temporada"
 pubDate: 2014-03-31
+updatedDate: 2026-12-21
 autor: ivanildo-pereira
 origem: arquivo
 legacyUrl: /resenha-de-seriado-house-cards-segunda-temporada/
-draft: true
+draft: false
+notaEditorial: "Texto de março de 2014, republicado do acervo."
 obra: House of Cards – 2ª temporada
 tipo: serie
 ficha:
@@ -59,4 +63,4 @@ Porque, no fim das contas, no universo da série (e no nosso, também), é cada 
 
 Cotação: ★★★★ Muito Bom
 
-loading...
+**Leia também:** [Os finais mais decepcionantes de seriados](/series/os-finais-mais-decepcionantes-de-seriados/) · [Crítica de Dexter: 8ª e última temporada](/resenhas/dexter-8-e-ultima-temporada/)

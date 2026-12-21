@@ -1,11 +1,14 @@
 ---
+
 title: "Planeta dos Macacos: O Confronto"
-description: Cinema
+description: "Crítica de Planeta dos Macacos: O Confronto (2014): Cesar e os humanos disputam o mesmo território numa fábula sobre comunicação e guerra."
 pubDate: 2014-07-22
+updatedDate: 2026-12-21
 autor: ivanildo-pereira
 origem: arquivo
 legacyUrl: /oblogquenaoestavala/nos-cinemas-planeta-dos-macacos-o-confronto-dawn-of-the-planet-of-the-apes-2014/
-draft: true
+draft: false
+notaEditorial: "Texto de julho de 2014, republicado do acervo."
 obra: "Planeta dos Macacos: O Confronto"
 tipo: filme
 ficha:
@@ -36,16 +39,6 @@ ficha:
 anoObra: 2014
 ---
 
-Cinema
-
-**Publicado em** julho 22nd, 2014 | *por Ivanildo Pereira*
-
-1
-
-# Nos cinemas: PLANETA DOS MACACOS: O CONFRONTO (Dawn of the Planet of the Apes, 2014)
-
--   [Tweet](http://twitter.com/share)
-
 ## Cotação: ★★★★ Muito Bom
 
 *GUERRA DOS MUNDOS*
@@ -72,18 +65,4 @@ E ao longo da narrativa, Cesar é quem passa por um arco: ao final o líder sím
 
 O único aspecto do longa que não é dominado pelo conflito é a convivência entre os mundos real e virtual, entre as pessoas que realmente existem e aquelas que só existem no filme e no computador. Esses dois mundos convivem cada vez mais próximos, sem problemas.
 
-**Tags:** Andy Serkis, Gary Oldman, Jason Clarke, Matt Reeves
-
-#### About the Author
-
-Ivanildo Pereira Me formei em Ciências Biológicas mas o amor pelo cinema e pela arte falou mais alto. Depois estudei Jornalismo, tendo me formado em 2013 e escrevo sobre cinema desde 2010, após ter feito o curso Teoria, Linguagem e Crítica Cinematográfica do crítico Pablo Villaça. Literatura, música e cinema são meus maiores interesses…
-
-#### Related Posts
-
-##### Nos cinemas: ROBOCOP (2014) →
-
-##### A HORA MAIS ESCURA (Zero Dark Thirty, 2012) →
-
-##### OS INFRATORES (Lawless, 2012) →
-
-##### Nos cinemas: O HOBBIT: UMA JORNADA INESPERADA (The Hobbit: An Unexpected Journey, 2012) →
+**Leia também:** [Crítica de Godzilla (2014)](/resenhas/godzilla-2014/) · [Crítica de Jurassic World (2015)](/resenhas/jurassic-world-o-mundo-dos-dinossauros/)

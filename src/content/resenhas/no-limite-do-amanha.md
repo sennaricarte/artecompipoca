@@ -1,11 +1,14 @@
 ---
+
 title: No Limite do Amanhã
-description: Cinema
+description: "Crítica de No Limite do Amanhã (2014): Tom Cruise morre, acorda e repete o dia da batalha contra os alienígenas ao lado de Emily Blunt."
 pubDate: 2014-06-02
+updatedDate: 2026-12-21
 autor: ivanildo-pereira
 origem: arquivo
 legacyUrl: /oblogquenaoestavala/nos-cinemas-no-limite-do-amanha-edge-of-tomorrow-2014/
-draft: true
+draft: false
+notaEditorial: "Texto de junho de 2014, republicado do acervo."
 obra: No Limite do Amanhã
 tipo: filme
 ficha:
@@ -36,16 +39,6 @@ ficha:
 anoObra: 2014
 ---
 
-Cinema
-
-**Publicado em** junho 2nd, 2014 | *por Ivanildo Pereira*
-
-0
-
-# Nos cinemas: NO LIMITE DO AMANHÃ (Edge of Tomorrow, 2014)
-
--   [Tweet](http://twitter.com/share)
-
 ## Cotação: ★★★ Bom
 
 *O VIDEOGAME DE TOM CRUISE*
@@ -68,18 +61,4 @@ Esses elementos ajudam a dar um pouco de frescor a "No Limite do Amanhã", pois 
 
 Então este novo trabalho do astro acaba sendo apenas mais um trabalho mediano da sua safra recente: "Encontro Explosivo" (Knight and Day, 2009), "Jack Reacher: O Último Tiro" (Jack Reacher, 2012) e "Oblivion" (2013) não foram ruins, mas também não foram particularmente memoráveis, e "No Limite do Amanhã" segue o mesmo caminho. A única exceção nessa recente filmografia foi o ótimo "Missão Impossível: Protocolo Fantasma" (Mission: Impossible – Ghost Protocol, 2011), mas mesmo esse também parecia um videogame. Talvez "No Limite do Amanhã" represente melhor que os outros o momento atual da carreira de Cruise: agora, ele só quer jogar.
 
-**Tags:** Doug Liman, Emily Blunt, Tom Cruise
-
-#### About the Author
-
-Ivanildo Pereira Me formei em Ciências Biológicas mas o amor pelo cinema e pela arte falou mais alto. Depois estudei Jornalismo, tendo me formado em 2013 e escrevo sobre cinema desde 2010, após ter feito o curso Teoria, Linguagem e Crítica Cinematográfica do crítico Pablo Villaça. Literatura, música e cinema são meus maiores interesses…
-
-#### Related Posts
-
-##### Nos cinemas: OBLIVION (2013) →
-
-##### Nos cinemas: JACK REACHER: O ÚLTIMO TIRO (Jack Reacher, 2012) →
-
-##### Nos cinemas: LOOPER: ASSASSINOS DO FUTURO (Looper, 2012) →
-
-##### Nos cinemas: MISSÃO IMPOSSÍVEL: PROTOCOLO FANTASMA (Mission: Impossible – Ghost Protocol, 2011) →
+**Leia também:** [Crítica de Interestelar (2014)](/resenhas/interestelar/) · [Crítica de Planeta dos Macacos: O Confronto (2014)](/resenhas/planeta-dos-macacos-o-confronto/)

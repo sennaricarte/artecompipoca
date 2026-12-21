@@ -1,12 +1,16 @@
 ---
+
 title: "Boyhood: o tempo como grande pano de fundo"
-description: "[](https://www.addtoany.com/share_save)"
+description: "Crítica de Boyhood (2014): Richard Linklater filma Mason dos 5 aos 18 anos e faz do tempo o grande pano de fundo da vida."
+seoTitle: "Crítica de Boyhood (2014)"
 pubDate: 2015-01-02
+updatedDate: 2026-12-21
 autor: welenson-castro
 origem: arquivo
 legacyUrl: /boyhood-o-tempo-como-grande-pano-de-fundo/
-draft: true
-obra: "Boyhood: o tempo como grande pano de fundo"
+draft: false
+notaEditorial: "Texto de janeiro de 2015, republicado do acervo."
+obra: Boyhood
 tipo: filme
 ficha:
   tituloOriginal: Boyhood
@@ -30,6 +34,7 @@ ficha:
   wikidataId: Q4103201
 anoObra: 2014
 ---
+
 O roteiro de **Boyhood** todos já devem conhecer, o acompanhamento da vida de Mason a partir de seus 5 anos até os 18. Aqui vale o destaque para o diretor **Richard Linklater** que merece ser reconhecido podendo até ser aclamado por tamanha maestria filmando o tempo como grande remédio, ou melhor, por colocar a vida num filme e o tempo como grande pano de fundo, tal como ocorre na vida.
 
 A saber: num ciclo de 20 anos, de 93 a 2013, ele filmou, naturalmente, a vida do casal Jesse e Celine na trilogia Antes do Amanhecer, Pôr do Sol e Meia-noite, e agora, com ousadia se interessa pela vida de um garoto da infância à juventude. Passando pelo ambiente familiar como formador do ser humano, ao menos deixando questões nesse sentido.
@@ -47,3 +52,5 @@ O filme deixa essas e outras questões interessantes, mas suas quase três horas
 Descrevendo numa metáfora, ver ele sendo levado pela maré em alguns momentos e buscando suas próprias ondas, em outros. Evidenciando sempre a busca incessante por algo, inclusive inúmeras respostas para crescentes perguntas as quais vamos nos deparando conforme o passar do tempo. Descobrir o mundo e descobrir-se. Perder, errar, sofrer, ter esperanças, aprender…
 
 O ideal talvez não exista, mas será que o encanto não esteja em viver tão-somente o presente? Ou isso é algo que fica na juventude?
+
+**Leia também:** [Crítica de La La Land (2016)](/resenhas/la-la-land-2016/) · [Crítica de Azul é a Cor Mais Quente (2013)](/resenhas/azul-e-a-cor-mais-quente/)

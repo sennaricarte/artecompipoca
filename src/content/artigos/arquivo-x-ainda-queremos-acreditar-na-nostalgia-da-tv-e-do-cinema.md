@@ -1,11 +1,14 @@
 ---
+
 title: "Arquivo X: Ainda queremos acreditar na nostalgia da TV e do Cinema"
-description: "Sempre fui um rato de séries. O leitor talvez não se lembre, mas durante os anos 1990, a Rede Record – a mesma do bispo e dos Dez Mandamentos – era…"
+description: "Arquivo X e a era da nostalgia: o retorno de Mulder e Scully em 2016 e a onda de revivals que tomou a TV americana, de Fuller House a Twin Peaks."
 pubDate: 2016-02-04
+updatedDate: 2026-12-21
 autor: ivanildo-pereira
 origem: arquivo
 legacyUrl: /arquivo-x-ainda-queremos-acreditar-na-nostalgia-da-tv-e-do-cinema/
-draft: true
+draft: false
+notaEditorial: "Texto de fevereiro de 2016, republicado do acervo; escrito durante a exibição do revival de Arquivo X."
 editoria: cinema
 ---
 
@@ -32,3 +35,5 @@ Mas o público, ao que parece, sentiu esse hiato, pois o retorno de *Arquivo X* 
 É um fenômeno curioso: nos últimos anos a TV americana se destacou do cinema por mostrar narrativas ambiciosas com qualidades cinematográficas, e investindo no roteiro, enquanto o cinema foi cada vez mais dominado pelos efeitos visuais e pelas grandes franquias, Ora, o que são *Arquivo X, Três é Demais* e o novo *24 Horas* senão projetos de franquia, versão TV? Não são o equivalente televisivo das retomadas das sagas *Jurassic Park* e *Star Wars,* anos depois de terem sido dadas como encerradas? Vivemos na era da nostalgia – lembranças da época em que eu acompanhava *Arquivo X* na Record e na Fox, e dos velhos episódios, invariavelmente mexem comigo, e tenho certeza que cada leitor deste texto tem as suas próprias experiências. A minha geração, que cresceu com a série e outros produtos culturais e hoje está na casa dos 30-40 anos, é um grande mercado consumidor da cultura *pop.*
 
 Mas isso não necessariamente implica em algo negativo: só porque um estúdio ou um velho produtor que tirar a poeira de cima da sua criação e tentar de novo, isso não significa que só podemos ter um resultado ruim ou raso, feito apenas por questões mercadológicas – afinal, um filme chamado ***Mad Max: Estrada da Fúria*** provou isso recentemente. O *revival* de *Arquivo X* vai ser o equivalente televisivo de *Mad Max,* no sentido de possuir uma ambição narrativa poderosa, ao mesmo tempo em que recicla o clássico? Talvez não. Vai ser o equivalente a *Star Wars* ou *Jurassic World,* no sentido de conseguir ressuscitar a franquia e o interesse nela? Provavelmente. Vai acabar sendo tão bom quanto as nossas lembranças? Me perguntem de novo daqui a três semanas.
+
+**Leia também:** [Crítica de Hannibal: 2ª temporada](/resenhas/hannibal-2-temporada/) · [10 séries canceladas sem final](/series/10-series-canceladas-sem-final/)

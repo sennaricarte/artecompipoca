@@ -1,11 +1,15 @@
 ---
+
 title: Hannibal – 2ª temporada
-description: "Will Graham é um talentoso fornecedor de perfis criminosos, mas a mente de Hannibal é complexa demais até para ele."
+description: "Hannibal, 2ª temporada: Will Graham preso, Bedelia no encalço do canibal e Mason Verger entra em cena na série de Bryan Fuller."
+seoTitle: "Crítica de Hannibal: 2ª temporada"
 pubDate: 2014-03-09
+updatedDate: 2026-12-21
 autor: beth-nieto
 origem: arquivo
 legacyUrl: /hannibal-2a-temporada-imperdivel/
-draft: true
+draft: false
+notaEditorial: "Texto de março de 2014, republicado do acervo, às vésperas da estreia da temporada."
 obra: Hannibal – 2ª temporada
 tipo: serie
 ficha:
@@ -51,3 +55,5 @@ Hannibal é sem dúvida uma das melhores séries estreantes do último ano, e pa
 Você acha que o conhece?:
 
 Aceite a loucura:
+
+**Leia também:** [Arquivo X e a nostalgia da TV e do cinema](/cinema/arquivo-x-ainda-queremos-acreditar-na-nostalgia-da-tv-e-do-cinema/) · [10 séries canceladas sem final](/series/10-series-canceladas-sem-final/)

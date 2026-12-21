@@ -1,13 +1,17 @@
 ---
+
 title: 10 filmes de horror que você não pode perder
-description: "Nosso Top Lista de dessa vez traz uma super lista com 10 filmes de horror que você não pode perder, comente sobre os que você já assistiu, se tem…"
+description: "De O Exorcista a A Bruxa de Blair: 10 filmes de horror que você não pode perder, com clássicos de Polanski, Kubrick, Romero e Carpenter."
 pubDate: 2014-08-11
+updatedDate: 2026-12-21
 autor: regis-rocha
 origem: arquivo
 legacyUrl: /10-filmes-de-horror-que-voce-nao-pode-perder/
-draft: true
+draft: false
+notaEditorial: "Texto de agosto de 2014, republicado do acervo."
 editoria: cinema
 ---
+
 Nosso Top Lista de dessa vez traz uma super lista com 10 filmes de horror que você não pode perder, comente sobre os que você já assistiu, se tem algum na lista que você ainda não assistiu, não perca tempo. Confira:
 
 ## O Exorcista (1973)
@@ -58,3 +62,5 @@ A maior jogada de marketing da história do terror, esse filme gravado em forma 
 ## Evil Dead
 
 A refilmagem do clássico de terror de Raimi tirou o riso e colocou uma atmosfera arrepiante sobre o grupo de jovens que se isolam numa cabana para cuidar da amiga viciada e que acaba possuída pelo espírito da floresta e todos acabam por pagar o preço.
+
+**Leia também:** [Os melhores filmes de terror para o Halloween](/cinema/filmes-de-terror-para-o-halloween/) · [Crítica de Hereditário (2018)](/resenhas/hereditario-2018/)
